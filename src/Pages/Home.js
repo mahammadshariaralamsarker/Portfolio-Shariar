@@ -135,6 +135,37 @@ function Home() {
         </div>
       </section>
 
+      <section className="container mx-auto max-width relative px-4 pb-16">
+        <div className="animate-fade-up">
+          <p className="text-sm font-bold uppercase tracking-widest text-teal-600">AI Automation</p>
+          <h2 className="mt-1 text-3xl md:text-4xl font-extrabold text-dark-heading">I build AI automation that does real work</h2>
+          <p className="mt-3 text-content text-lg max-w-3xl">
+            At my current job and in my own projects, I build n8n automations and
+            AI chatbots connected to real APIs — booking assistants, Messenger and
+            WhatsApp replies, RAG document bots, and AI email assistants that save
+            hours of manual work every week.
+          </p>
+        </div>
+        <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          {[
+            ["n8n Workflows", "Multi-step automations connecting APIs, sheets, email and chat — with error handling and retries."],
+            ["AI Chatbots", "Messenger, WhatsApp and website bots powered by Gemini and Claude, with human handoff."],
+            ["RAG Document Bots", "Chat with your own documents — embeddings, vector search and grounded answers."],
+            ["Booking & Email AI", "API-connected booking assistants and AI email triage that reply, schedule and follow up."],
+          ].map(([title, desc], i) => (
+            <div key={title} className="animate-fade-up rounded-3xl bg-white p-6 shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl hover:ring-teal-200" style={{ animationDelay: `${i * 0.08}s` }}>
+              <p className="text-lg font-bold text-gray-900">{title}</p>
+              <p className="mt-2 text-sm leading-relaxed text-gray-500">{desc}</p>
+            </div>
+          ))}
+        </div>
+        <div className="mt-6 flex flex-wrap gap-2">
+          {["n8n", "Gemini AI", "Claude API", "RAG", "Vector Search", "Webhooks", "Messenger API", "WhatsApp API"].map((t) => (
+            <span key={t} className="rounded-full bg-teal-50 px-3.5 py-1.5 text-sm font-semibold text-teal-700 ring-1 ring-teal-100">{t}</span>
+          ))}
+        </div>
+      </section>
+
       <section className="container mx-auto max-width relative px-4 pb-24">
         <div className="flex items-end justify-between mb-8">
           <div>

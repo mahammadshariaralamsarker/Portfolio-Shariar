@@ -17,7 +17,7 @@ function About() {
             <p className="mt-4 text-content leading-relaxed">
               Right now I am actively building <strong>SupportOS</strong> — AI customer
               support for online shops with COD confirmation, fake-order detection,
-              Messenger &amp; WhatsApp inbox, and human approval for risky actions.
+              Messenger &amp; WhatsApp inbox, and human approval for risky actions. I also build AI automation at work — n8n workflows and an API-connected Claude booking chatbot — plus RAG document bots and AI email assistants.
             </p>
           </div>
           <div className="rounded-[2rem] bg-gray-900 p-8 text-white shadow-xl animate-floaty">
