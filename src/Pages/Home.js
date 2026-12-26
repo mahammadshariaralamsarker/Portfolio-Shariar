@@ -111,7 +111,7 @@ function Home() {
       </section>
 
       <section className="container mx-auto max-width relative px-4 pb-16">
-        <div className="relative overflow-hidden rounded-[2rem] bg-gray-900 text-white shadow-2xl">
+        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-900 via-gray-800 to-cyan-900 text-white shadow-2xl">
           <div className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-teal-600/30 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-cyan-500/25 blur-3xl" />
           <div className="relative grid items-center gap-10 px-6 py-10 md:px-12 md:py-14 lg:grid-cols-2">
