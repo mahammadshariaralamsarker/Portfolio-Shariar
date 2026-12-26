@@ -79,33 +79,32 @@ export const workDetails = [
 // Enter your Education Details here
 export const eduDetails = [
   {
-    Position: "Bachelor in Computer Science and Engineering",
+    Position: "Software Development Track (SDT), Batch 9",
+    Company: "Phitron",
+    Location: "Online",
+    Type: "Ongoing",
+    Duration: "2026 - Present",
+  },
+  {
+    Position: "Bachelor in Computer Science and Engineering (Final Year)",
     Company: `Institute of Science and Technology`,
     Location: "Dhaka",
     Type: "Full Time",
     Duration: "2021 - 2027 (Expected)",
   },
   {
-    Position: "Complete Web Development with Jhanker Mahbub",
-    Company: "Programming Hero",
-    
-    Location: "Online",
-    Type: "Full Time",
-    Duration: "Jan 2024 - Aug 2024",
-  },
-  {
     Position: "Next Level Web Development (Level 2) - Completed",
     Company: "Programming Hero",
     Location: "Online",
-    Type: "Full Time",
+    Type: "Completed",
     Duration: "Jan 2025 - 2026",
   },
   {
-    Position: "Software Development Track (SDT), Batch 9",
-    Company: "Phitron",
+    Position: "Complete Web Development with Jhanker Mahbub (Level 1) - Completed",
+    Company: "Programming Hero",
     Location: "Online",
-    Type: "Full Time",
-    Duration: "2026 - Present",
+    Type: "Completed",
+    Duration: "Jan 2024 - Aug 2024",
   },
 ];
 
