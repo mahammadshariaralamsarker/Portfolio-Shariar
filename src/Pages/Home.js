@@ -97,6 +97,44 @@ function Home() {
         </div>
       </section>
 
+      <section className="container mx-auto max-width relative px-4 pb-16">
+        <div className="relative overflow-hidden rounded-[2rem] bg-slate-950 px-6 py-10 md:px-12 md:py-14 text-white shadow-2xl">
+          <div className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-purple-600/30 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-sky-500/25 blur-3xl" />
+          <div className="relative md:flex items-center justify-between gap-10">
+            <div className="max-w-2xl">
+              <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-emerald-300 ring-1 ring-white/15">
+                <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+                Currently Building
+              </p>
+              <h2 className="mt-5 text-3xl md:text-5xl font-extrabold leading-tight">
+                SupportOS — AI support for online shops
+              </h2>
+              <p className="mt-4 text-slate-300 leading-relaxed md:text-lg">
+                I am actively building SupportOS: COD order confirmation, fake-order
+                detection, Messenger &amp; WhatsApp inbox, and AI replies with human
+                approval for risky actions. Separate Admin and Shop panels, built with
+                NestJS, Next.js, PostgreSQL, Prisma, Docker, and Gemini AI — heading
+                to the Shopify App Store first, then Bangladeshi small shops.
+              </p>
+              <div className="mt-6 flex flex-wrap gap-2">
+                {["NestJS", "Next.js", "PostgreSQL", "Prisma", "Docker", "Gemini AI", "Messenger API", "WhatsApp API"].map((t) => (
+                  <span key={t} className="rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-medium text-slate-200 ring-1 ring-white/10">{t}</span>
+                ))}
+              </div>
+            </div>
+            <div className="mt-8 md:mt-0 shrink-0 rounded-3xl bg-white/5 p-6 ring-1 ring-white/10 backdrop-blur">
+              <p className="text-sm font-semibold uppercase tracking-widest text-slate-400">Status</p>
+              <p className="mt-2 text-2xl font-extrabold">In Development</p>
+              <p className="mt-1 text-sm text-slate-400">Facebook connect &amp; AI reply flow built.<br />Pilot shops coming next.</p>
+              <Link to="/projects" className="mt-5 inline-block rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
+                See the project →
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       <section className="container mx-auto max-width relative px-4 pb-24">
         <div className="flex items-end justify-between mb-8">
           <div>
