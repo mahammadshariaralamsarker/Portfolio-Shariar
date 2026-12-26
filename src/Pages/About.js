@@ -35,32 +35,10 @@ function About() {
             <p className="mt-4 text-2xl font-extrabold">Senior Web Developer</p>
             <p className="text-gray-300">E-Learning and Earning Ltd.</p>
             <div className="mt-6 space-y-4 border-t border-white/10 pt-6 text-sm">
-              <div>
-                <p className="font-bold text-white">WordPress &amp; Shopify</p>
-                <p className="mt-1 leading-relaxed text-gray-200">Built and customized many WordPress websites and Shopify stores for real clients.</p>
-              </div>
-              <div>
-                <p className="font-bold text-white">Shopify App Development</p>
-                <p className="mt-1 leading-relaxed text-gray-200">Now building a Shopify app with SupportOS — AI support, COD confirmation and fake-order detection for shops.</p>
-              </div>
-              <div>
-                <p className="font-bold text-white">AI Automation</p>
-                <p className="mt-1 leading-relaxed text-gray-200">n8n workflows and API-connected AI chatbots at work.</p>
-              </div>
-            </div>
-            <div className="mt-6 space-y-4 border-t border-white/10 pt-6 text-sm">
-              <div>
-                <p className="font-bold text-white">Core Stack</p>
-                <p className="mt-1 leading-relaxed text-gray-200">React · Next.js · TypeScript · NestJS · PostgreSQL · MongoDB · Docker</p>
-              </div>
-              <div>
-                <p className="font-bold text-white">Projects</p>
-                <p className="mt-1 leading-relaxed text-gray-200">SupportOS, ShebaCare, Medi Mart, Bike Management and more complete products.</p>
-              </div>
-              <div>
-                <p className="font-bold text-white">Experience</p>
-                <p className="mt-1 leading-relaxed text-gray-200">About 2 years building production web applications, dashboards and e-commerce.</p>
-              </div>
+              <div><p className="font-bold text-white">Location</p><p className="mt-1 text-gray-200">Dhaka, Bangladesh</p></div>
+              <div><p className="font-bold text-white">Availability</p><p className="mt-1 leading-relaxed text-gray-200">Open to full-stack, backend and Shopify app opportunities.</p></div>
+              <div><p className="font-bold text-white">Also</p><p className="mt-1 leading-relaxed text-gray-200">Web instructor, teaching junior students and building in public.</p></div>
+              <div><p className="font-bold text-white">Contact</p><p className="mt-1 break-all text-gray-200">mahammadshariaralam@gmail.com</p><p className="mt-1 text-gray-200">WhatsApp: 01518788918</p></div>
             </div>
             <div className="mt-6 border-t border-white/10 pt-6">
               <p className="text-sm uppercase tracking-widest text-gray-200 font-bold">Studying</p>
