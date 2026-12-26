@@ -54,6 +54,10 @@ function About() {
                 <p className="mt-1 leading-relaxed text-gray-200">React · Next.js · TypeScript · NestJS · PostgreSQL · MongoDB · Docker</p>
               </div>
               <div>
+                <p className="font-bold text-white">Projects</p>
+                <p className="mt-1 leading-relaxed text-gray-200">SupportOS, ShebaCare, Medi Mart, Bike Management and more complete products.</p>
+              </div>
+              <div>
                 <p className="font-bold text-white">Experience</p>
                 <p className="mt-1 leading-relaxed text-gray-200">About 2 years building production web applications, dashboards and e-commerce.</p>
               </div>
