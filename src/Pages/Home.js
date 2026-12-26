@@ -50,10 +50,12 @@ function Home() {
             {tagline}
           </h2>
           <p className="mt-4 text-content max-w-2xl leading-relaxed">
-            Senior Web Developer at E-Learning and Earning Ltd. I have built many
-            WordPress websites and Shopify stores, and now I am building a Shopify
-            app — plus dashboards, booking systems, and AI-assisted customer support,
-            from database to deployment.
+            Senior Web Developer at E-Learning and Earning Ltd. Frontend: React,
+            Next.js, TypeScript, Redux, Tailwind CSS. Backend: Node.js, Express,
+            NestJS, PostgreSQL, MongoDB, Prisma, TypeORM, Redis, JWT and role-based
+            access. I have built many WordPress websites and Shopify stores, now
+            building a Shopify app, plus n8n AI automation, AI chatbots, dashboards,
+            booking systems and Docker deployment — from database to production.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">

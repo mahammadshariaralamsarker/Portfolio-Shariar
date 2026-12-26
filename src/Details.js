@@ -33,7 +33,7 @@ export const logos = {
 // Enter your Personal Details here
 export const personalDetails = {
   name: "Mahammad Shariar Alam Sarker",
-  tagline: "Full-Stack Developer building modern web applications with React, Next.js, TypeScript, NestJS, PostgreSQL, and the MERN/PERN stack.",
+  tagline: "Full-Stack Developer — React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL, MongoDB, Prisma, TypeORM, Docker, WordPress, Shopify, and AI automation with n8n.",
   img: profile,
   about: `I am a final-year BSc CSE student at the Institute of Science and Technology, Dhaka, and a full-stack developer with about 2 years of experience building production web applications.
 
