@@ -21,7 +21,7 @@ function Technologies() {
       items: [
         [logo("nodedotjs"), "Node.js"], [logo("express"), "Express"], [logo("nestjs"), "NestJS"],
         [logo("postgresql"), "PostgreSQL"], [logo("mongodb"), "MongoDB"], [logo("prisma"), "Prisma"],
-        [logo("redis"), "Redis"], [logo("docker"), "Docker"],
+        [logo("redis"), "Redis"], [logo("docker"), "Docker"], [logo("typeorm"), "TypeORM"],
       ],
     },
     {
