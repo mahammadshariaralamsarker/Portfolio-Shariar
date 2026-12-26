@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 import { socialMediaUrl, contactDetails } from "../Details";
 function Footer() {
   return (
-    <footer className="w-full bg-gradient-to-br from-teal-900 via-gray-800 to-cyan-900 text-white">
+    <footer className="w-full bg-gradient-to-br from-teal-700 via-teal-800 to-cyan-800 text-white">
       <div className="mx-auto max-w-6xl px-6 py-12 grid gap-8 md:grid-cols-3">
         <div>
           <p className="text-2xl font-extrabold">Shariar<span className="text-teal-400">.</span></p>

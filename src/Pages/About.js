@@ -20,7 +20,7 @@ function About() {
               Messenger &amp; WhatsApp inbox, and human approval for risky actions. I also build AI automation at work — n8n workflows and an API-connected Claude booking chatbot — plus RAG document bots and AI email assistants.
             </p>
           </div>
-          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-900 via-gray-800 to-cyan-900 p-8 text-white shadow-xl">
+          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-700 via-teal-800 to-cyan-800 p-8 text-white shadow-xl">
             <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-emerald-300 ring-1 ring-white/15">
               <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" /> Currently
             </p>
