@@ -15,7 +15,11 @@ function Home() {
     }).from(imgRef.current, { y: 28, opacity: 0, duration: 0.8 }, "-=0.5");
   }, []);
 
-  const skills = ["React", "Next.js", "TypeScript", "NestJS", "PostgreSQL", "MongoDB", "Docker", "WordPress", "Shopify"];
+  const skills = [
+    ["react", "React"], ["nextdotjs", "Next.js"], ["typescript", "TypeScript"],
+    ["nestjs", "NestJS"], ["postgresql", "PostgreSQL"], ["mongodb", "MongoDB"],
+    ["docker", "Docker"], ["wordpress", "WordPress"], ["shopify", "Shopify"], ["n8n", "n8n AI Automation"],
+  ];
   const stats = [
     { value: "2+", label: "Years Experience" },
     { value: "10+", label: "Projects Built" },
@@ -33,7 +37,7 @@ function Home() {
         <div ref={heroRef} className="md:w-3/5">
           <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-1.5 text-sm font-semibold text-emerald-700">
             <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-            Available for new opportunities
+            Available for new opportunities · Dhaka, Bangladesh
           </p>
           <h1 className="mb-3 text-xl md:text-2xl font-semibold text-dark-heading">
             Hi, 👋 My name is
@@ -70,8 +74,9 @@ function Home() {
           </div>
 
           <div className="mt-8 flex flex-wrap gap-2">
-            {skills.map((skill) => (
-              <span key={skill} className="rounded-full bg-white px-3.5 py-1.5 text-sm font-medium text-gray-700 shadow-sm ring-1 ring-gray-200 transition hover:ring-teal-300 hover:text-teal-700">
+            {skills.map(([slug, skill]) => (
+              <span key={skill} className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-gray-700 shadow-sm ring-1 ring-gray-200 transition hover:-translate-y-0.5 hover:ring-teal-300 hover:text-teal-700">
+                <img src={`https://cdn.simpleicons.org/${slug}`} alt="" className="h-4 w-4" loading="lazy" />
                 {skill}
               </span>
             ))}
@@ -88,7 +93,7 @@ function Home() {
             />
             <div className="absolute -bottom-5 -left-5 rounded-2xl bg-white px-5 py-3 shadow-xl ring-1 ring-gray-100">
               <p className="text-sm font-bold text-gray-900">Full-Stack Developer</p>
-              <p className="text-xs text-gray-600">MERN · PERN · NestJS</p>
+              <p className="text-xs text-gray-600">MERN · PERN · Shopify App · AI Automation</p>
             </div>
           </div>
         </div>
