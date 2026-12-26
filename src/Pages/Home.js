@@ -1,7 +1,7 @@
 import React, { useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
-import { personalDetails, socialMediaUrl, projectDetails } from "../Details";
+import { personalDetails, socialMediaUrl, projectDetails, contactDetails } from "../Details";
 
 function Home() {
   const { name, tagline, img } = personalDetails;
@@ -21,7 +21,7 @@ function Home() {
     { value: "10+", label: "Projects Built" },
     { value: "3", label: "Roles: Frontend · Backend · Instructor" },
   ];
-  const featured = projectDetails.slice(0, 3);
+  const featured = ["SupportOS", "ShebaCare", "Medi Mart"].map((t) => projectDetails.find((p) => p.title === t)).filter(Boolean);
 
   return (
     <main className="relative overflow-hidden">
@@ -59,6 +59,12 @@ function Home() {
             <a href={socialMediaUrl.github} target="_blank" rel="noreferrer" className="rounded-full border-2 border-gray-300 px-7 py-3.5 font-semibold text-dark-heading transition hover:border-gray-500">
               GitHub
             </a>
+          </div>
+
+          <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+            <a href={`https://wa.me/880${contactDetails.whatsapp.slice(1)}`} target="_blank" rel="noreferrer" className="text-emerald-700 hover:underline">WhatsApp: {contactDetails.whatsapp}</a>
+            <a href={`tel:${contactDetails.phone}`} className="text-gray-700 hover:underline">Secondary: {contactDetails.phone}</a>
+            <a href={`mailto:${contactDetails.email}`} className="text-teal-700 hover:underline">{contactDetails.email}</a>
           </div>
 
           <div className="mt-8 flex flex-wrap gap-2">
