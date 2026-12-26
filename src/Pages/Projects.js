@@ -1,13 +1,14 @@
 import React, { useMemo, useState } from "react";
 import Project from "../Components/Project";
 import { projectDetails } from "../Details";
-const filters = ["All", "Full-Stack", "AI", "E-commerce", "WordPress", "Shopify"];
+const filters = ["All", "Full-Stack", "AI", "E-commerce"];
+const categories = { "SupportOS": ["AI", "Full-Stack"], "ShebaCare": ["Full-Stack"], "Medi Mart": ["E-commerce", "Full-Stack"], "Bike Management": ["Full-Stack"], "E-Ticket": ["Full-Stack"], "Global Academia": ["Full-Stack"] };
 function Projects() {
   const [filter, setFilter] = useState("All");
   const [sort, setSort] = useState("featured");
   const list = useMemo(() => {
     let items = [...projectDetails];
-    if (filter !== "All") items = items.filter((p) => `${p.title} ${p.description} ${p.techstack}`.toLowerCase().includes(filter.toLowerCase().replace("-", " ")) || (filter === "AI" && /ai|supportos|chatbot/i.test(`${p.title} ${p.description}`)));
+    if (filter !== "All") items = items.filter((p) => (categories[p.title] || []).includes(filter));
     if (sort === "az") items.sort((a, b) => a.title.localeCompare(b.title));
     if (sort === "za") items.sort((a, b) => b.title.localeCompare(a.title));
     return items;
