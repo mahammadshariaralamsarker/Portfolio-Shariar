@@ -105,38 +105,52 @@ function Home() {
       </section>
 
       <section className="container mx-auto max-width relative px-4 pb-16">
-        <div className="relative overflow-hidden rounded-[2rem] bg-gray-900 px-6 py-10 md:px-12 md:py-14 text-white shadow-2xl">
+        <div className="relative overflow-hidden rounded-[2rem] bg-gray-900 text-white shadow-2xl">
           <div className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-teal-600/30 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-cyan-500/25 blur-3xl" />
-          <div className="relative md:flex items-center justify-between gap-10">
-            <div className="max-w-2xl">
+          <div className="relative grid items-center gap-10 px-6 py-10 md:px-12 md:py-14 lg:grid-cols-2">
+            <div>
               <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-emerald-300 ring-1 ring-white/15">
                 <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
-                Currently Building
+                Currently Building · In Development
               </p>
               <h2 className="mt-5 text-3xl md:text-5xl font-extrabold leading-tight">
                 SupportOS — AI support for online shops
               </h2>
               <p className="mt-4 text-gray-300 leading-relaxed md:text-lg">
-                I am actively building SupportOS: COD order confirmation, fake-order
-                detection, Messenger &amp; WhatsApp inbox, and AI replies with human
-                approval for risky actions. Separate Admin and Shop panels, built with
-                NestJS, Next.js, PostgreSQL, Prisma, Docker, and Gemini AI — heading
-                to the Shopify App Store first, then Bangladeshi small shops.
+                COD order confirmation, fake-order detection, Messenger &amp; WhatsApp
+                inbox, and AI replies with human approval for risky actions. Separate
+                Admin and Shop panels — heading to the Shopify App Store first, then
+                Bangladeshi small shops.
               </p>
+              <ul className="mt-6 grid gap-3 text-sm text-gray-200 sm:grid-cols-2">
+                {["COD confirmation & fake-order detection", "Messenger & WhatsApp inbox", "AI replies, human approval", "Admin + Shop panels"].map((f) => (
+                  <li key={f} className="flex items-start gap-2">
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-teal-500/20 text-xs font-bold text-teal-300">✓</span>
+                    {f}
+                  </li>
+                ))}
+              </ul>
               <div className="mt-6 flex flex-wrap gap-2">
-                {["NestJS", "Next.js", "PostgreSQL", "Prisma", "Docker", "Gemini AI", "Messenger API", "WhatsApp API"].map((t) => (
+                {["NestJS", "Next.js", "PostgreSQL", "Prisma", "Docker", "Gemini AI"].map((t) => (
                   <span key={t} className="rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-medium text-gray-200 ring-1 ring-white/10">{t}</span>
                 ))}
               </div>
-            </div>
-            <div className="mt-8 md:mt-0 shrink-0 rounded-3xl bg-white/5 p-6 ring-1 ring-white/10 backdrop-blur">
-              <p className="text-sm font-semibold uppercase tracking-widest text-gray-400">Status</p>
-              <p className="mt-2 text-2xl font-extrabold">In Development</p>
-              <p className="mt-1 text-sm text-gray-400">Facebook connect &amp; AI reply flow built.<br />Pilot shops coming next.</p>
-              <Link to="/projects" className="mt-5 inline-block rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
+              <Link to="/projects" className="mt-7 inline-block rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
                 See the project →
               </Link>
+            </div>
+            <div className="relative animate-floaty">
+              <div className="absolute -inset-3 rounded-[2rem] bg-teal-500/25 blur-2xl" />
+              <img
+                src={projectDetails.find((p) => p.title === "SupportOS")?.image}
+                alt="SupportOS dashboard"
+                className="relative w-full rounded-3xl object-cover shadow-2xl ring-1 ring-white/20"
+              />
+              <div className="absolute -bottom-4 left-4 rounded-2xl bg-white px-4 py-2.5 text-gray-900 shadow-xl">
+                <p className="text-xs font-bold uppercase tracking-widest text-teal-600">Status</p>
+                <p className="text-sm font-extrabold">Facebook connect &amp; AI reply built</p>
+              </div>
             </div>
           </div>
         </div>
