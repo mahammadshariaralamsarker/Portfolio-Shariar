@@ -4,7 +4,7 @@ import { projectDetails } from "../Details";
 const filters = ["All", "Full-Stack", "AI", "E-commerce"];
 const categories = { "SupportOS": ["AI", "Full-Stack"], "ShebaCare": ["Full-Stack"], "Medi Mart": ["E-commerce", "Full-Stack"], "Bike Management": ["Full-Stack"], "E-Ticket": ["Full-Stack"], "Global Academia": ["Full-Stack"] };
 function Projects() {
-  const [filter, setFilter] = useState("All");
+  const [filter, setFilter] = useState("Full-Stack");
   const [sort, setSort] = useState("featured");
   const list = useMemo(() => {
     let items = [...projectDetails];
