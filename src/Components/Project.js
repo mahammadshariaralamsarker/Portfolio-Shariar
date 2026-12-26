@@ -12,7 +12,7 @@ function Project({ id, title, image, description, techstack }) {
         <p className="mt-2 text-sm leading-relaxed text-gray-500">
           {description.length > 180 ? `${description.slice(0, 180)}...` : description}
         </p>
-        {techstack && <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-purple-600">{techstack}</p>}
+        {techstack && <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-teal-600">{techstack}</p>}
         <NavLink to={`/project/${id}`} className="mt-5 block w-full rounded-full bg-gradient py-3 text-center font-semibold text-white shadow-md transition hover:opacity-90">
           View Project Details →
         </NavLink>

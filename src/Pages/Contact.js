@@ -5,9 +5,9 @@ function Contact() {
   const { email, phone } = contactDetails;
   return (
     <main className="container mx-auto max-width px-4 pt-12 pb-24 relative overflow-hidden">
-      <div className="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-purple-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl" />
       <section className="relative mx-auto max-w-3xl text-center animate-fade-up">
-        <p className="text-sm font-bold uppercase tracking-widest text-purple-600">Contact</p>
+        <p className="text-sm font-bold uppercase tracking-widest text-teal-600">Contact</p>
         <h1 className="mt-2 text-4xl md:text-6xl font-extrabold text-dark-heading leading-tight">
           Let&apos;s build something <span className="bg-clip-text bg-gradient text-transparent">great</span>
         </h1>

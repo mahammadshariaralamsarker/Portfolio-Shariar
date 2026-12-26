@@ -21,9 +21,9 @@ function Technologies() {
 
   return (
     <main className="container mx-auto max-width px-4 pt-12 pb-24 relative overflow-hidden">
-      <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-sky-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-cyan-400/20 blur-3xl" />
       <section className="relative animate-fade-up">
-        <p className="text-sm font-bold uppercase tracking-widest text-purple-600">Technologies</p>
+        <p className="text-sm font-bold uppercase tracking-widest text-teal-600">Technologies</p>
         <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading">
           My <span className="bg-clip-text bg-gradient text-transparent">Tech Stack</span>
         </h1>
@@ -38,7 +38,7 @@ function Technologies() {
         <h2 className="text-3xl font-extrabold text-dark-heading">Backend &amp; More</h2>
         <div className="mt-6 flex flex-wrap gap-3">
           {backend.map((t) => (
-            <span key={t} className="rounded-full bg-slate-950 px-5 py-2.5 font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-purple-700">{t}</span>
+            <span key={t} className="rounded-full bg-slate-950 px-5 py-2.5 font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-teal-700">{t}</span>
           ))}
         </div>
       </section>

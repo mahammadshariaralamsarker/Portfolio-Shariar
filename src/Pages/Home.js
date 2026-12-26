@@ -25,8 +25,8 @@ function Home() {
 
   return (
     <main className="relative overflow-hidden">
-      <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-sky-400/20 blur-3xl" />
-      <div className="pointer-events-none absolute top-40 -right-32 h-96 w-96 rounded-full bg-pink-500/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-cyan-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute top-40 -right-32 h-96 w-96 rounded-full bg-cyan-500/20 blur-3xl" />
 
       <section className="container mx-auto max-width section relative md:flex justify-between items-center gap-12 px-4 pt-10 md:pt-16 pb-16">
         <div ref={heroRef} className="md:w-3/5">
@@ -50,7 +50,7 @@ function Home() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link to="/projects" className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg shadow-purple-500/25 transition hover:-translate-y-0.5 hover:shadow-xl">
+            <Link to="/projects" className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg shadow-teal-500/25 transition hover:-translate-y-0.5 hover:shadow-xl">
               View Projects →
             </Link>
             <Link to="/contact" className="rounded-full border-2 border-slate-900 px-7 py-3.5 font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white">
@@ -63,7 +63,7 @@ function Home() {
 
           <div className="mt-8 flex flex-wrap gap-2">
             {skills.map((skill) => (
-              <span key={skill} className="rounded-full bg-white px-3.5 py-1.5 text-sm font-medium text-gray-700 shadow-sm ring-1 ring-gray-200 transition hover:ring-purple-300 hover:text-purple-700">
+              <span key={skill} className="rounded-full bg-white px-3.5 py-1.5 text-sm font-medium text-gray-700 shadow-sm ring-1 ring-gray-200 transition hover:ring-teal-300 hover:text-teal-700">
                 {skill}
               </span>
             ))}
@@ -99,8 +99,8 @@ function Home() {
 
       <section className="container mx-auto max-width relative px-4 pb-16">
         <div className="relative overflow-hidden rounded-[2rem] bg-slate-950 px-6 py-10 md:px-12 md:py-14 text-white shadow-2xl">
-          <div className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-purple-600/30 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-sky-500/25 blur-3xl" />
+          <div className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-teal-600/30 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-cyan-500/25 blur-3xl" />
           <div className="relative md:flex items-center justify-between gap-10">
             <div className="max-w-2xl">
               <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-emerald-300 ring-1 ring-white/15">
@@ -138,10 +138,10 @@ function Home() {
       <section className="container mx-auto max-width relative px-4 pb-24">
         <div className="flex items-end justify-between mb-8">
           <div>
-            <p className="text-sm font-bold uppercase tracking-widest text-purple-600">Selected Work</p>
+            <p className="text-sm font-bold uppercase tracking-widest text-teal-600">Selected Work</p>
             <h2 className="mt-1 text-3xl md:text-4xl font-extrabold text-dark-heading">Featured Projects</h2>
           </div>
-          <Link to="/projects" className="hidden sm:inline font-semibold text-purple-600 hover:underline">
+          <Link to="/projects" className="hidden sm:inline font-semibold text-teal-600 hover:underline">
             All projects →
           </Link>
         </div>
@@ -154,7 +154,7 @@ function Home() {
               <div className="p-6">
                 <h3 className="text-xl font-bold text-slate-900">{p.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-gray-500 line-clamp-3">{p.description}</p>
-                <p className="mt-4 text-sm font-semibold text-purple-600">View details →</p>
+                <p className="mt-4 text-sm font-semibold text-teal-600">View details →</p>
               </div>
             </Link>
           ))}

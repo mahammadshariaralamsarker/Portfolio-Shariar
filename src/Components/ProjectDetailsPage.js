@@ -36,7 +36,7 @@ function ProjectDetailsPage() {
             href={project.previewLink}
             target="_blank"
             rel="noreferrer"
-            className="bg-blue-600 hover:bg-blue-700 text-white font-medium px-6 py-2 rounded shadow transition"
+            className="bg-teal-600 hover:bg-teal-700 text-white font-medium px-6 py-2 rounded shadow transition"
           >
             🔗 Live Preview
           </a>
