@@ -14,11 +14,19 @@ function About() {
         <div className="mt-8 grid md:grid-cols-3 gap-6">
           <div className="md:col-span-2 rounded-[2rem] bg-white p-8 shadow-sm ring-1 ring-gray-100">
             <p className="text-content leading-relaxed text-lg">{personalDetails.about}</p>
-            <p className="mt-4 text-content leading-relaxed">
-              Right now I am actively building <strong>SupportOS</strong> — AI customer
-              support for online shops with COD confirmation, fake-order detection,
-              Messenger &amp; WhatsApp inbox, and human approval for risky actions. I also build AI automation at work — n8n workflows and an API-connected Claude booking chatbot — plus RAG document bots and AI email assistants.
-            </p>
+            {[
+              ["Frontend Development", "React, Next.js, TypeScript, Redux and Tailwind CSS — responsive dashboards, e-commerce interfaces and admin panels."],
+              ["Backend Development", "Node.js, Express and NestJS with PostgreSQL, MongoDB, Prisma, TypeORM and Redis — REST APIs, JWT authentication, role-based access and secure business logic."],
+              ["WordPress & Shopify", "Built and customized many WordPress websites and Shopify stores for real clients, and now building a Shopify app."],
+              ["AI & Automation", "n8n workflows, API-connected AI chatbots, RAG document bots and AI email assistants, with human approval for risky actions."],
+              ["Currently Building: SupportOS", "AI customer support for online shops — COD confirmation, fake-order detection, Messenger & WhatsApp inbox, separate Admin and Shop panels."],
+              ["Deployment", "Docker, VPS, Vercel, Render and Supabase — from local development to production."],
+            ].map(([title, text]) => (
+              <div key={title} className="mt-6 border-t border-gray-100 pt-5">
+                <h3 className="font-bold text-gray-900">{title}</h3>
+                <p className="mt-1 leading-relaxed text-content">{text}</p>
+              </div>
+            ))}
           </div>
           <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-800 via-teal-900 to-teal-900 p-8 text-white shadow-xl">
             <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-teal-300 ring-1 ring-white/15">
