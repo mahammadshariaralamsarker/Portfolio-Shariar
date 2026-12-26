@@ -12,11 +12,11 @@ function Header() {
     setIsOpen(!isOpen);
   };
 
-  const activeLinkStyle = "text-teal-500";   
-  const inactiveLinkStyle = "text-gray-700 hover:text-teal-600 transition";    
+  const activeLinkStyle = "rounded-full bg-teal-50 px-4 py-2 font-semibold text-teal-700 ring-1 ring-teal-100";   
+  const inactiveLinkStyle = "rounded-full px-4 py-2 font-medium text-gray-700 transition hover:bg-gray-50 hover:text-teal-700";    
 
   return (
-    <header className="sticky top-0 z-50 bg-white/85 backdrop-blur-md shadow-sm md:flex justify-between items-center px-6 md:px-10 py-3">
+    <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100 md:flex justify-between items-center px-6 md:px-10 py-3">
       <div className="flex justify-between items-center     py-5 md:py-0">
         <NavLink to="/">
           <span className="text-2xl font-extrabold bg-clip-text bg-gradient text-transparent">Shariar<span className="text-gray-900">.</span></span>

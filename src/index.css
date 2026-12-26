@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@500;600;700;800&display=swap");
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -20,7 +20,7 @@
 }
 body {
   overflow-x: hidden;
-  font-family: Poppins, sans-serif;
+  font-family: Inter, Poppins, sans-serif; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
   background: #ffffff;
   color: #1f2428;
 }
@@ -42,3 +42,9 @@ body::-webkit-scrollbar {
 .animate-floaty { animation: floaty 5s ease-in-out infinite; }
 .delay-1 { animation-delay: .05s; } .delay-2 { animation-delay: .1s; } .delay-3 { animation-delay: .15s; }
 .bg-gradient { background-size: 200% 200%; animation: gradientMove 6s ease infinite; }
+
+html { scroll-behavior: smooth; }
+::selection { background: #0d9488; color: #fff; }
+h1, h2, h3 { font-family: Poppins, Inter, sans-serif; letter-spacing: -0.02em; }
+a, button { -webkit-tap-highlight-color: transparent; }
+img { user-select: none; }
