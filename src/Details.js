@@ -90,7 +90,7 @@ export const eduDetails = [
     Company: `Institute of Science and Technology`,
     Location: "Dhaka",
     Type: "Full Time",
-    Duration: "2021 - 2027 (Expected)",
+    Duration: "2021 - 2028 (Expected)",
   },
   {
     Position: "Next Level Web Development (Level 2) - Completed",
