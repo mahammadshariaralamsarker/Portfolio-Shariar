@@ -27,7 +27,7 @@ function Contact() {
   return (
     <main className="container mx-auto max-width px-4 pt-12 pb-24 relative overflow-hidden">
       <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl" />
-      <div className="pointer-events-none absolute bottom-0 -right-24 h-80 w-80 rounded-full bg-cyan-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute bottom-0 -right-24 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl" />
       <section className="relative animate-fade-up">
         <p className="text-sm font-bold uppercase tracking-widest text-teal-600">Contact</p>
         <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading leading-tight">
@@ -44,7 +44,7 @@ function Contact() {
           {cards.map((c, i) => {
             const inner = (
               <>
-                <p className={`text-xs font-bold uppercase tracking-widest ${c.dark ? "text-emerald-300" : "text-teal-600"}`}>{c.label}</p>
+                <p className={`text-xs font-bold uppercase tracking-widest ${c.dark ? "text-teal-300" : "text-teal-600"}`}>{c.label}</p>
                 <p className={`mt-2 break-all text-lg font-extrabold ${c.dark ? "text-white" : "text-gray-900"}`}>{c.value}</p>
                 <p className={`mt-1 text-sm ${c.dark ? "text-gray-400" : "text-gray-800"}`}>{c.sub}</p>
               </>
@@ -71,7 +71,7 @@ function Contact() {
           </div>
           <textarea value={form.message} onChange={(e) => setForm({ ...form, message: e.target.value })} placeholder="Write your message..." rows="6" className="mt-4 w-full rounded-2xl border border-gray-200 bg-gray-50 px-5 py-3.5 outline-none transition focus:border-teal-400 focus:bg-white focus:ring-4 focus:ring-teal-100" />
           <div className="mt-6 flex flex-wrap gap-3">
-            <button onClick={sendWhatsApp} className="rounded-full bg-emerald-600 px-7 py-3.5 font-semibold text-white shadow-lg shadow-emerald-600/25 transition hover:-translate-y-0.5 hover:bg-emerald-500">
+            <button onClick={sendWhatsApp} className="rounded-full bg-teal-600 px-7 py-3.5 font-semibold text-white shadow-lg shadow-teal-600/25 transition hover:-translate-y-0.5 hover:bg-teal-500">
               Send on WhatsApp
             </button>
             <button onClick={sendEmail} className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">

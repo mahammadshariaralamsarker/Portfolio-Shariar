@@ -7,7 +7,7 @@
   @apply mx-auto px-5 md:px-8; max-width: 1200px;
 }
 .bg-gradient {
-  @apply bg-gradient-to-r from-teal-600 via-cyan-600 to-slate-900;
+  @apply bg-gradient-to-r from-teal-700 to-teal-900;
 }
 .text-gradient {
   @apply bg-clip-text bg-gradient text-transparent;

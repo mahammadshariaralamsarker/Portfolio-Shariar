@@ -5,7 +5,7 @@ import { projectDetails } from "../Details";
 function Projects() {
   return (
     <main className="container mx-auto max-width px-4 pt-12 pb-24 relative overflow-hidden">
-      <div className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-cyan-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl" />
       <section className="relative animate-fade-up">
         <p className="text-sm font-bold uppercase tracking-widest text-teal-600">Projects</p>
         <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading">

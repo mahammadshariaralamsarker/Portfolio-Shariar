@@ -22,7 +22,7 @@ import projectImage2 from "./assets/projects/Bike Management.png";
 import projectImage3 from "./assets/projects/ETicket.png";
 import projectImage4 from "./assets/projects/globalAcademia.png";
 import projectImage5 from "./assets/projects/supportos.jpg";
-import projectImage6 from "./assets/projects/project6.jpg";
+import projectImage6 from "./assets/projects/shebacare.jpg";
 
 // Logos
 export const logos = {

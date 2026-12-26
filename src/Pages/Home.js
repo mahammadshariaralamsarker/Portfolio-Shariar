@@ -30,13 +30,13 @@ function Home() {
 
   return (
     <main className="relative overflow-hidden">
-      <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-cyan-400/20 blur-3xl" />
-      <div className="pointer-events-none absolute top-40 -right-32 h-96 w-96 rounded-full bg-cyan-500/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-teal-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute top-40 -right-32 h-96 w-96 rounded-full bg-teal-500/20 blur-3xl" />
 
       <section className="container mx-auto max-width section relative md:flex justify-between items-center gap-12 px-4 pt-10 md:pt-16 pb-16">
         <div ref={heroRef} className="md:w-3/5">
-          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-1.5 text-sm font-semibold text-emerald-700">
-            <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-teal-200 bg-teal-50 px-4 py-1.5 text-sm font-semibold text-teal-700">
+            <span className="h-2 w-2 rounded-full bg-teal-500 animate-pulse" />
             Available for new opportunities · Dhaka, Bangladesh
           </p>
           <h1 className="mb-3 text-xl md:text-2xl font-semibold text-dark-heading">
@@ -68,7 +68,7 @@ function Home() {
           </div>
 
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
-            <a href={`https://wa.me/880${contactDetails.whatsapp.slice(1)}`} target="_blank" rel="noreferrer" className="text-emerald-700 hover:underline">WhatsApp: {contactDetails.whatsapp}</a>
+            <a href={`https://wa.me/880${contactDetails.whatsapp.slice(1)}`} target="_blank" rel="noreferrer" className="text-teal-700 hover:underline">WhatsApp: {contactDetails.whatsapp}</a>
             <a href={`tel:${contactDetails.phone}`} className="text-gray-900 hover:underline">Secondary: {contactDetails.phone}</a>
             <a href={`mailto:${contactDetails.email}`} className="text-teal-700 hover:underline">{contactDetails.email}</a>
           </div>
@@ -111,13 +111,13 @@ function Home() {
       </section>
 
       <section className="container mx-auto max-width relative px-4 pb-16">
-        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-700 via-teal-800 to-cyan-800 text-white shadow-2xl">
+        <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-800 via-teal-900 to-teal-900 text-white shadow-2xl">
           <div className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-teal-600/30 blur-3xl" />
-          <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-cyan-500/25 blur-3xl" />
+          <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-teal-500/25 blur-3xl" />
           <div className="relative grid items-center gap-10 px-6 py-10 md:px-12 md:py-14 lg:grid-cols-2">
             <div>
-              <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-emerald-300 ring-1 ring-white/15">
-                <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" />
+              <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-1.5 text-sm font-semibold text-teal-300 ring-1 ring-white/15">
+                <span className="h-2 w-2 rounded-full bg-teal-400 animate-pulse" />
                 Currently Building · In Development
               </p>
               <h2 className="mt-5 text-3xl md:text-5xl font-extrabold leading-tight">
