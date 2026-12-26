@@ -130,7 +130,7 @@ function Home() {
                 Bangladeshi small shops.
               </p>
               <ul className="mt-6 grid gap-3 text-sm text-gray-200 sm:grid-cols-2">
-                {["COD confirmation & fake-order detection", "Messenger & WhatsApp inbox", "AI replies, human approval", "Admin + Shop panels"].map((f) => (
+                {["COD order confirmation before dispatch", "Fake-order & risky-order detection", "Messenger & WhatsApp inbox in one place", "AI replies with human approval", "Separate Admin & Shop panels", "Per-shop Facebook Page connection"].map((f) => (
                   <li key={f} className="flex items-start gap-2">
                     <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-teal-500/20 text-xs font-bold text-teal-300">✓</span>
                     {f}
@@ -176,7 +176,7 @@ function Home() {
         <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
           {[
             ["n8n Workflows", "Multi-step automations connecting APIs, sheets, email and chat — with error handling and retries."],
-            ["AI Chatbots", "Messenger, WhatsApp and website bots powered by Gemini and Claude, with human handoff."],
+            ["AI Chatbots", "Messenger, WhatsApp and website bots that answer customers and hand off to a human when needed."],
             ["RAG Document Bots", "Chat with your own documents — embeddings, vector search and grounded answers."],
             ["Booking & Email AI", "API-connected booking assistants and AI email triage that reply, schedule and follow up."],
           ].map(([title, desc], i) => (
