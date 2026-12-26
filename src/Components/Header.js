@@ -9,7 +9,7 @@ function Header() {
   const { github, facebook, linkdein } = socialMediaUrl;
   const close = () => setIsOpen(false);
   return (
-    <header className="sticky top-0 z-50 absolute inset-x-0 top-0 bg-transparent px-5 py-3 md:px-10">
+    <header className="sticky top-0 z-50 border-b border-gray-100 bg-white px-5 py-3 md:px-10">
       <div className="mx-auto flex max-w-6xl items-center justify-between">
         <button onClick={() => setIsOpen(true)} aria-label="Open menu" className="flex h-11 w-11 items-center justify-center rounded-full bg-teal-50 text-teal-800 ring-1 ring-teal-100 transition active:scale-95 md:hidden">
           <svg width="22" height="16" viewBox="0 0 16 13" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M1.4 1.3H14.6M1.4 6.3H10M1.4 11.3H14.6" /></svg>
