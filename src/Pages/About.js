@@ -11,7 +11,7 @@ function About() {
         <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading">
           Developer, instructor, <span className="bg-clip-text bg-gradient text-transparent">builder.</span>
         </h1>
-        <div className="mt-8 grid md:grid-cols-3 gap-6">
+        <div className="mt-8 grid items-start md:grid-cols-3 gap-6">
           <div className="md:col-span-2 rounded-[2rem] bg-white p-8 shadow-sm ring-1 ring-gray-100">
             <p className="text-content leading-relaxed text-lg">{personalDetails.about}</p>
             {[
@@ -28,7 +28,7 @@ function About() {
               </div>
             ))}
           </div>
-          <div className="relative overflow-hidden rounded-[2rem] bg-gradient-to-br from-teal-800 via-teal-900 to-teal-900 p-8 text-white shadow-xl">
+          <div className="relative overflow-hidden rounded-[2rem] md:sticky md:top-24 bg-gradient-to-br from-teal-800 via-teal-900 to-teal-900 p-8 text-white shadow-xl">
             <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-teal-300 ring-1 ring-white/15">
               <span className="h-2 w-2 rounded-full bg-teal-400 animate-pulse" /> Currently
             </p>
