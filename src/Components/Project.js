@@ -1,5 +1,6 @@
 import React from "react";
 import { NavLink } from "react-router-dom";
+import TechLogos from "./TechLogos";
 
 function Project({ id, title, image, description, techstack }) {
   return (
@@ -12,7 +13,7 @@ function Project({ id, title, image, description, techstack }) {
         <p className="mt-2 text-sm leading-relaxed text-gray-800">
           {description.length > 180 ? `${description.slice(0, 180)}...` : description}
         </p>
-        {techstack && <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-teal-700">{techstack}</p>}
+        <TechLogos techstack={techstack} />
         <NavLink to={`/project/${id}`} className="mt-5 block w-full rounded-full bg-gradient py-3 text-center font-semibold text-white shadow-md transition hover:opacity-90">
           View Project Details →
         </NavLink>

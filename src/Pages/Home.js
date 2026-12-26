@@ -1,6 +1,7 @@
 import React, { useRef, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
+import TechLogos from "../Components/TechLogos";
 import { personalDetails, socialMediaUrl, projectDetails, contactDetails } from "../Details";
 
 function Home() {
@@ -228,7 +229,7 @@ function Home() {
             <div className="p-7 md:p-9">
               <h3 className="text-3xl font-extrabold text-gray-900">{selected.title}</h3>
               <p className="mt-3 leading-relaxed text-gray-800">{selected.description}</p>
-              <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-teal-700">{selected.techstack}</p>
+              <TechLogos techstack={selected.techstack} limit={12} />
               <div className="mt-7 flex flex-wrap gap-3">
                 <a href={selected.previewLink} target="_blank" rel="noreferrer" className="rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">Live Preview</a>
                 <a href={selected.githubLink} target="_blank" rel="noreferrer" className="rounded-full bg-gray-900 px-6 py-3 font-semibold text-white transition hover:-translate-y-0.5">View Code</a>
