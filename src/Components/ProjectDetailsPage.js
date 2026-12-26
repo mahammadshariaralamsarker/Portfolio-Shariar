@@ -20,7 +20,7 @@ function ProjectDetailsPage() {
       <img src={project.image} alt={project.title} className="mt-8 max-h-[28rem] w-full rounded-[2rem] object-cover shadow-xl ring-1 ring-gray-100" />
       <div className="mt-8 rounded-[2rem] bg-white p-7 md:p-9 shadow-sm ring-1 ring-gray-100">
         <h2 className="text-2xl font-extrabold text-gray-900">About this project</h2>
-        <p className="mt-3 leading-relaxed text-gray-600">{project.description}</p>
+        <p className="mt-3 leading-relaxed text-gray-800">{project.description}</p>
         <div className="mt-7 flex flex-wrap gap-3">
           <a href={project.previewLink} target="_blank" rel="noreferrer" className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">Live Preview</a>
           <a href={project.githubLink} target="_blank" rel="noreferrer" className="rounded-full bg-gray-900 px-7 py-3.5 font-semibold text-white transition hover:-translate-y-0.5">View Code</a>

@@ -46,7 +46,7 @@ function Contact() {
               <>
                 <p className={`text-xs font-bold uppercase tracking-widest ${c.dark ? "text-emerald-300" : "text-teal-600"}`}>{c.label}</p>
                 <p className={`mt-2 break-all text-lg font-extrabold ${c.dark ? "text-white" : "text-gray-900"}`}>{c.value}</p>
-                <p className={`mt-1 text-sm ${c.dark ? "text-gray-400" : "text-gray-600"}`}>{c.sub}</p>
+                <p className={`mt-1 text-sm ${c.dark ? "text-gray-400" : "text-gray-800"}`}>{c.sub}</p>
               </>
             );
             const cls = `animate-fade-up rounded-[1.75rem] p-6 transition hover:-translate-y-1.5 ${c.dark ? "bg-gray-900 shadow-xl" : "bg-white shadow-sm ring-1 ring-gray-100 hover:shadow-xl"}`;
@@ -64,7 +64,7 @@ function Contact() {
 
         <div className="lg:col-span-3 animate-fade-up delay-1 rounded-[2rem] bg-white p-7 md:p-9 shadow-sm ring-1 ring-gray-100">
           <h2 className="text-2xl font-extrabold text-gray-900">Send a message</h2>
-          <p className="mt-1 text-sm text-gray-600">Fill this in, then send it straight to my WhatsApp or email.</p>
+          <p className="mt-1 text-sm text-gray-800">Fill this in, then send it straight to my WhatsApp or email.</p>
           <div className="mt-6 grid sm:grid-cols-2 gap-4">
             <input value={form.name} onChange={(e) => setForm({ ...form, name: e.target.value })} placeholder="Your name" className="rounded-2xl border border-gray-200 bg-gray-50 px-5 py-3.5 outline-none transition focus:border-teal-400 focus:bg-white focus:ring-4 focus:ring-teal-100" />
             <input value={form.subject} onChange={(e) => setForm({ ...form, subject: e.target.value })} placeholder="Subject (job / project)" className="rounded-2xl border border-gray-200 bg-gray-50 px-5 py-3.5 outline-none transition focus:border-teal-400 focus:bg-white focus:ring-4 focus:ring-teal-100" />

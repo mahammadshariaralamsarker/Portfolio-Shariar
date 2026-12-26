@@ -9,7 +9,7 @@ function Project({ id, title, image, description, techstack }) {
       </div>
       <div className="p-6">
         <h2 className="text-xl font-bold text-gray-900">{title}</h2>
-        <p className="mt-2 text-sm leading-relaxed text-gray-600">
+        <p className="mt-2 text-sm leading-relaxed text-gray-800">
           {description.length > 180 ? `${description.slice(0, 180)}...` : description}
         </p>
         {techstack && <p className="mt-3 text-xs font-semibold uppercase tracking-wide text-teal-600">{techstack}</p>}

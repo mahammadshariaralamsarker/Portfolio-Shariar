@@ -13,7 +13,7 @@ function Header() {
   };
 
   const activeLinkStyle = "rounded-full bg-teal-50 px-4 py-2 font-semibold text-teal-700 ring-1 ring-teal-100";   
-  const inactiveLinkStyle = "rounded-full px-4 py-2 font-medium text-gray-700 transition hover:bg-gray-50 hover:text-teal-700";    
+  const inactiveLinkStyle = "rounded-full px-4 py-2 font-medium text-gray-900 transition hover:bg-gray-50 hover:text-teal-700";    
 
   return (
     <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100 md:flex justify-between items-center px-6 md:px-10 py-3">
@@ -89,17 +89,17 @@ function Header() {
         </ul>
         <ul className="flex justify-evenly items-center my-5 md:my-0 md:space-x-5 md:mr-5">
         <li>
-            <a href={github} className="text-gray-700 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
+            <a href={github} className="text-gray-900 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faGithub} />
             </a>
           </li>
           <li>
-            <a href={linkdein} className="text-gray-700 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
+            <a href={linkdein} className="text-gray-900 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </li>
           <li>
-            <a href={facebook} className="text-gray-700 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
+            <a href={facebook} className="text-gray-900 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faFacebook} />
             </a>
           </li>

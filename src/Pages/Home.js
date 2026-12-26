@@ -69,13 +69,13 @@ function Home() {
 
           <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
             <a href={`https://wa.me/880${contactDetails.whatsapp.slice(1)}`} target="_blank" rel="noreferrer" className="text-emerald-700 hover:underline">WhatsApp: {contactDetails.whatsapp}</a>
-            <a href={`tel:${contactDetails.phone}`} className="text-gray-700 hover:underline">Secondary: {contactDetails.phone}</a>
+            <a href={`tel:${contactDetails.phone}`} className="text-gray-900 hover:underline">Secondary: {contactDetails.phone}</a>
             <a href={`mailto:${contactDetails.email}`} className="text-teal-700 hover:underline">{contactDetails.email}</a>
           </div>
 
           <div className="mt-8 flex flex-wrap gap-2">
             {skills.map(([slug, skill]) => (
-              <span key={skill} className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-gray-700 shadow-sm ring-1 ring-gray-200 transition hover:-translate-y-0.5 hover:ring-teal-300 hover:text-teal-700">
+              <span key={skill} className="inline-flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-sm font-semibold text-gray-900 shadow-sm ring-1 ring-gray-200 transition hover:-translate-y-0.5 hover:ring-teal-300 hover:text-teal-700">
                 <img src={`https://cdn.simpleicons.org/${slug}`} alt="" className="h-4 w-4" loading="lazy" />
                 {skill}
               </span>
@@ -93,7 +93,7 @@ function Home() {
             />
             <div className="absolute -bottom-5 -left-5 rounded-2xl bg-white px-5 py-3 shadow-xl ring-1 ring-gray-100">
               <p className="text-sm font-bold text-gray-900">Full-Stack Developer</p>
-              <p className="text-xs text-gray-600">MERN · PERN · Shopify App · AI Automation</p>
+              <p className="text-xs text-gray-800">MERN · PERN · Shopify App · AI Automation</p>
             </div>
           </div>
         </div>
@@ -104,7 +104,7 @@ function Home() {
           {stats.map((s) => (
             <div key={s.label} className="rounded-3xl bg-white p-6 text-center shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1 hover:shadow-lg">
               <p className="text-4xl font-extrabold bg-clip-text bg-gradient text-transparent">{s.value}</p>
-              <p className="mt-1 text-sm font-medium text-gray-600">{s.label}</p>
+              <p className="mt-1 text-sm font-medium text-gray-800">{s.label}</p>
             </div>
           ))}
         </div>
@@ -182,7 +182,7 @@ function Home() {
           ].map(([title, desc], i) => (
             <div key={title} className="animate-fade-up rounded-3xl bg-white p-6 shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl hover:ring-teal-200" style={{ animationDelay: `${i * 0.08}s` }}>
               <p className="text-lg font-bold text-gray-900">{title}</p>
-              <p className="mt-2 text-sm leading-relaxed text-gray-600">{desc}</p>
+              <p className="mt-2 text-sm leading-relaxed text-gray-800">{desc}</p>
             </div>
           ))}
         </div>
@@ -211,7 +211,7 @@ function Home() {
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="text-xl font-bold text-gray-900">{p.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-600 line-clamp-3">{p.description}</p>
+                <p className="mt-2 text-sm leading-relaxed text-gray-800 line-clamp-3">{p.description}</p>
                 <p className="mt-auto pt-4 text-sm font-semibold text-teal-600">View details →</p>
               </div>
             </button>
@@ -227,12 +227,12 @@ function Home() {
             </div>
             <div className="p-7 md:p-9">
               <h3 className="text-3xl font-extrabold text-gray-900">{selected.title}</h3>
-              <p className="mt-3 leading-relaxed text-gray-600">{selected.description}</p>
+              <p className="mt-3 leading-relaxed text-gray-800">{selected.description}</p>
               <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-teal-600">{selected.techstack}</p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <a href={selected.previewLink} target="_blank" rel="noreferrer" className="rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">Live Preview</a>
                 <a href={selected.githubLink} target="_blank" rel="noreferrer" className="rounded-full bg-gray-900 px-6 py-3 font-semibold text-white transition hover:-translate-y-0.5">View Code</a>
-                <button onClick={() => setSelected(null)} className="rounded-full border-2 border-gray-200 px-6 py-3 font-semibold text-gray-700 transition hover:border-gray-400">Close</button>
+                <button onClick={() => setSelected(null)} className="rounded-full border-2 border-gray-200 px-6 py-3 font-semibold text-gray-900 transition hover:border-gray-400">Close</button>
               </div>
             </div>
           </div>
