@@ -33,15 +33,13 @@ export const logos = {
 // Enter your Personal Details here
 export const personalDetails = {
   name: "Mahammad Shariar Alam Sarker",
-  tagline: "I build things for the web — modern, responsive, and scalable applications using TypeScript, MERN Stack, and  NEXT JS.",
+  tagline: "Full-Stack Developer building modern web applications with React, Next.js, TypeScript, NestJS, PostgreSQL, and the MERN/PERN stack.",
   img: profile,
-  about: `As a dedicated Computer Science and Engineering student at the Institute of Science and Technology in Dhanmondi, I have cultivated a strong foundation in software development and problem-solving. Over the past year, I have focused extensively on mastering the MERN stack—MongoDB, Express.js, React, and Node.js—and building dynamic, responsive web applications.
+  about: `I am a final-year BSc CSE student at the Institute of Science and Technology, Dhaka, and a full-stack developer with about 2 years of experience building production web applications.
 
-In addition to my proficiency in web development, I am skilled in problem-solving, data structures, object-oriented programming (OOP), and database management systems. These competencies enable me to design efficient algorithms, develop robust software, and effectively manage data in complex systems.
+I currently work as a Senior Web Developer at E-Learning and Earning Ltd. Before that, I worked as a Backend Developer at Softvence, Betopia Group. My core stack is React, Next.js, TypeScript, Node.js, NestJS, PostgreSQL, MongoDB, Prisma, Docker, WordPress, and Shopify.
 
-I am passionate about leveraging technology to solve real-world challenges and am eager to collaborate in innovative environments where I can contribute and grow further.
-
-`,
+My complete projects include ShebaCare, SupportOS, Medi-Mart, and Bike Management — covering role-based dashboards, secure authentication, payments, booking rules, AI-assisted customer support, and real business workflows.`,
 };
 
 // Enter your Social Media URLs here
@@ -55,44 +53,37 @@ export const socialMediaUrl = {
 
 // Enter your Work Experience here
 export const workDetails = [
-  /* {
-    Position: "Frontend Web Developer",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
+  {
+    Position: "Senior Web Developer",
+    Company: "E-Learning and Earning Ltd.",
+    Location: "Dhaka, Bangladesh",
     Type: "Full Time",
-    Duration: "Sep 2021 - Dec 2021",
-  }, */
-  /* {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
-  }, */
-  // {
-  //   Position: "Internship",
-  //   Company: `Company Name here`,
-  //   Location: "Bengaluru",
-  //   Type: "Internship",
-  //   Duration: "Sep 2021 - Dec 2021",
-  // },
-  /* {
-    Position: "Internship",
-    Company: `Company Name here`,
-    Location: "Bengaluru",
-    Type: "Internship",
-    Duration: "Sep 2021 - Dec 2021",
-  }, */
+    Duration: "Jul 2026 - Present",
+  },
+  {
+    Position: "Backend Developer",
+    Company: "Softvence, Betopia Group",
+    Location: "Dhaka, Bangladesh",
+    Type: "Full Time",
+    Duration: "2025 - Jun 2026",
+  },
+  {
+    Position: "Freelance Web Developer",
+    Company: "Remote Clients",
+    Location: "Remote",
+    Type: "Freelance",
+    Duration: "2024 - Present",
+  },
 ];
 
 // Enter your Education Details here
 export const eduDetails = [
   {
     Position: "Bachelor in Computer Science and Engineering",
-    Company: `Institude of Science and Technology`,
+    Company: `Institute of Science and Technology`,
     Location: "Dhaka",
     Type: "Full Time",
-    Duration: "Aug 2022 - Present",
+    Duration: "2021 - 2027 (Expected)",
   },
   {
     Position: "Complete Web Development with Jhanker Mahbub",
@@ -100,16 +91,22 @@ export const eduDetails = [
     
     Location: "Online",
     Type: "Full Time",
-    Duration: "Jan 2024 - Auguest 2024",
+    Duration: "Jan 2024 - Aug 2024",
   },
   {
-    Position: "Next Level Web Development Level 2",
+    Position: "Next Level Web Development (Level 2) - Completed",
     Company: "Programming Hero",
     Location: "Online",
     Type: "Full Time",
-    Duration: "Jan 2025 - Present",
+    Duration: "Jan 2025 - 2026",
   },
-
+  {
+    Position: "Software Development Track (SDT), Batch 9",
+    Company: "Phitron",
+    Location: "Online",
+    Type: "Full Time",
+    Duration: "2026 - Present",
+  },
 ];
 
 // Tech Stack and Tools
@@ -167,48 +164,35 @@ Plan your journey with ease.`,
   },
   {
     id: 4,
-    title: "Project title 4",
+    title: "ShebaCare",
     image: projectImage4,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-       previewLink: "https://6525608411ddcb38f9e30cd4--flourishing-caramel-4d2d77.netlify.app/",
-      githubLink: "https://github.com/mahammadshariaralamsarker/global_academia",
+    description: `Doctor appointment platform with Patient, Doctor, and Admin roles. Includes Google and email OTP login, JWT role-based authorization, doctor search, Stripe booking, double-booking prevention, offers, payment ledger, dashboards, and dynamic content management.`,
+    techstack: "Next.js, TypeScript, NestJS, PostgreSQL, Prisma, JWT, Stripe, Tailwind CSS",
+       previewLink: "https://shebacare-frontend.vercel.app",
+    githubLink: "https://github.com/mahammadshariaralamsarker/shebacare-frontend",
   },
   {
     id: 5,
-    title: "Project title 5",
+    title: "SupportOS",
     image: projectImage5,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
+    description: `AI customer-support platform for online shops: COD order confirmation, fake-order detection, Messenger and WhatsApp inbox, AI replies with human approval for risky actions, separate Admin and Shop panels, and per-shop social account connection.`,
+    techstack: "Next.js, TypeScript, NestJS, PostgreSQL, Prisma, Docker, Gemini AI, Meta Messenger/WhatsApp APIs",
+    previewLink: "https://github.com/mahammadshariaralamsarker/supportos-frontend",
+    githubLink: "https://github.com/mahammadshariaralamsarker/supportos-backend",
   },
   {
     id: 6,
-    title: "Project title 6",
+    title: "Global Academia",
     image: projectImage6,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
-  },
-  {
-    id: 7,
-    title: "Project title 7",
-    image: projectImage6,
-    description: `This is sample project description random things are here in description This is sample
-project lorem ipsum generator for dummy content`,
-    techstack: "HTML/CSS, JavaScript",
-    previewLink: "https://google.com",
-    githubLink: "https://github.com",
+    description: `Education platform frontend with course browsing and a clean responsive interface, built as a complete web project with structured pages and reusable components.`,
+    techstack: "HTML, CSS, JavaScript, React, Tailwind CSS",
+    previewLink: "https://6525608411ddcb38f9e30cd4--flourishing-caramel-4d2d77.netlify.app/",
+    githubLink: "https://github.com/mahammadshariaralamsarker/global_academia",
   },
 ];
 
 // Enter your Contact Details here
 export const contactDetails = {
   email: "mahammadshariaralam@gmail.com",
-  phone: "01518788918",
+  phone: "01856512495",
 };
