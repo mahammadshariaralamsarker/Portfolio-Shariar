@@ -28,9 +28,7 @@ function Technologies() {
       title: "CMS, Commerce, AI & Automation",
       desc: "Shops, content sites and AI-assisted products.",
       items: [
-        [logo("wordpress"), "WordPress"], [logo("woocommerce"), "WooCommerce"],
-        [logo("shopify"), "Shopify"], [logo("googlegemini"), "Gemini AI"],
-        [logo("n8n"), "n8n"], [logo("anthropic"), "Claude AI"],
+        [logo("wordpress"), "WordPress"], [logo("shopify"), "Shopify"], [logo("n8n"), "n8n"],
       ],
     },
     {
