@@ -195,4 +195,5 @@ Plan your journey with ease.`,
 export const contactDetails = {
   email: "mahammadshariaralam@gmail.com",
   phone: "01856512495",
+  whatsapp: "01518788918",
 };

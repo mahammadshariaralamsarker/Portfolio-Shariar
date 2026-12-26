@@ -25,7 +25,8 @@ function Footer() {
         <div>
           <p className="font-bold">Get in touch</p>
           <a href={`mailto:${contactDetails.email}`} className="mt-3 block break-all text-sm text-gray-400 hover:text-teal-300">{contactDetails.email}</a>
-          <a href={`tel:${contactDetails.phone}`} className="mt-2 block text-sm text-gray-400 hover:text-teal-300">{contactDetails.phone}</a>
+          <a href={`https://wa.me/880${contactDetails.whatsapp.slice(1)}`} target="_blank" rel="noreferrer" className="mt-2 block text-sm text-gray-400 hover:text-teal-300">WhatsApp: {contactDetails.whatsapp}</a>
+          <a href={`tel:${contactDetails.phone}`} className="mt-2 block text-sm text-gray-400 hover:text-teal-300">Secondary: {contactDetails.phone}</a>
           <div className="mt-4 flex gap-4 text-sm font-semibold">
             <a href={socialMediaUrl.github} target="_blank" rel="noreferrer" className="text-teal-300 hover:underline">GitHub</a>
             <a href={socialMediaUrl.facebook} target="_blank" rel="noreferrer" className="text-teal-300 hover:underline">Facebook</a>
