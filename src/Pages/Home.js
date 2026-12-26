@@ -1,7 +1,7 @@
 import React, { useRef, useEffect } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
-import { personalDetails, socialMediaUrl } from "../Details";
+import { personalDetails, socialMediaUrl, projectDetails } from "../Details";
 
 function Home() {
   const { name, tagline, img } = personalDetails;
@@ -11,80 +11,117 @@ function Home() {
   useEffect(() => {
     const tl = gsap.timeline({ defaults: { ease: "Power3.easeOut" } });
     tl.from(heroRef.current.children, {
-      y: 24,
-      opacity: 0,
-      duration: 0.7,
-      stagger: 0.12,
-    }).from(
-      imgRef.current,
-      { y: 24, opacity: 0, duration: 0.7 },
-      "-=0.4"
-    );
+      y: 28, opacity: 0, duration: 0.8, stagger: 0.1,
+    }).from(imgRef.current, { y: 28, opacity: 0, duration: 0.8 }, "-=0.5");
   }, []);
 
-  const skills = ["React", "Next.js", "TypeScript", "NestJS", "PostgreSQL", "Docker"];
+  const skills = ["React", "Next.js", "TypeScript", "NestJS", "PostgreSQL", "MongoDB", "Docker", "WordPress", "Shopify"];
+  const stats = [
+    { value: "2+", label: "Years Experience" },
+    { value: "10+", label: "Projects Built" },
+    { value: "3", label: "Roles: Frontend · Backend · Instructor" },
+  ];
+  const featured = projectDetails.slice(0, 3);
 
   return (
-    <main className="container mx-auto max-width section md:flex justify-between items-center gap-10 px-4">
-      <div ref={heroRef} className="md:w-2/3">
-        <p className="mb-4 inline-block rounded-full border border-blue-200 bg-blue-50 px-4 py-1 text-sm font-semibold text-blue-700">
-          Full-Stack Developer · Dhaka, Bangladesh
-        </p>
-        <h1 className="mb-4 text-2xl text-dark-heading dark:text-light-heading md:text-4xl xl:text-5xl xl:leading-tight font-bold">
-          Hi, 👋 My Name is
-        </h1>
-        <h1 className="text-3xl bg-clip-text bg-gradient text-transparent md:text-5xl xl:text-6xl xl:leading-tight font-bold mb-6">
-          {name}
-        </h1>
-        <h2 className="text-lg text-content md:text-2xl xl:leading-relaxed font-medium max-w-2xl">
-          {tagline}
-        </h2>
+    <main className="relative overflow-hidden">
+      <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-sky-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute top-40 -right-32 h-96 w-96 rounded-full bg-pink-500/20 blur-3xl" />
 
-        <div className="mt-8 flex flex-wrap gap-3">
-          <Link
-            to="/projects"
-            className="rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-md transition hover:opacity-90"
-          >
-            View Projects
-          </Link>
-          <Link
-            to="/contact"
-            className="rounded-full border-2 border-blue-500 px-6 py-3 font-semibold text-blue-600 transition hover:bg-blue-50"
-          >
-            Contact Me
-          </Link>
-          <a
-            href={socialMediaUrl.github}
-            target="_blank"
-            rel="noreferrer"
-            className="rounded-full border-2 border-gray-300 px-6 py-3 font-semibold text-dark-heading transition hover:bg-gray-50"
-          >
-            GitHub
-          </a>
+      <section className="container mx-auto max-width section relative md:flex justify-between items-center gap-12 px-4 pt-10 md:pt-16 pb-16">
+        <div ref={heroRef} className="md:w-3/5">
+          <p className="mb-5 inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-4 py-1.5 text-sm font-semibold text-emerald-700">
+            <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
+            Available for new opportunities
+          </p>
+          <h1 className="mb-3 text-xl md:text-2xl font-semibold text-dark-heading">
+            Hi, 👋 My name is
+          </h1>
+          <h1 className="text-4xl bg-clip-text bg-gradient text-transparent md:text-6xl xl:text-7xl xl:leading-tight font-extrabold mb-5">
+            {name}
+          </h1>
+          <h2 className="text-lg text-content md:text-2xl xl:leading-relaxed font-medium max-w-2xl">
+            {tagline}
+          </h2>
+          <p className="mt-4 text-content max-w-2xl leading-relaxed">
+            Senior Web Developer at E-Learning and Earning Ltd. I build complete
+            products — dashboards, booking systems, e-commerce, and AI-assisted
+            customer support — from database to deployment.
+          </p>
+
+          <div className="mt-8 flex flex-wrap gap-3">
+            <Link to="/projects" className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg shadow-purple-500/25 transition hover:-translate-y-0.5 hover:shadow-xl">
+              View Projects →
+            </Link>
+            <Link to="/contact" className="rounded-full border-2 border-slate-900 px-7 py-3.5 font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white">
+              Contact Me
+            </Link>
+            <a href={socialMediaUrl.github} target="_blank" rel="noreferrer" className="rounded-full border-2 border-gray-300 px-7 py-3.5 font-semibold text-dark-heading transition hover:border-gray-500">
+              GitHub
+            </a>
+          </div>
+
+          <div className="mt-8 flex flex-wrap gap-2">
+            {skills.map((skill) => (
+              <span key={skill} className="rounded-full bg-white px-3.5 py-1.5 text-sm font-medium text-gray-700 shadow-sm ring-1 ring-gray-200 transition hover:ring-purple-300 hover:text-purple-700">
+                {skill}
+              </span>
+            ))}
+          </div>
         </div>
 
-        <div className="mt-8 flex flex-wrap gap-2">
-          {skills.map((skill) => (
-            <span
-              key={skill}
-              className="rounded-full bg-gray-100 px-3 py-1 text-sm font-medium text-gray-700"
-            >
-              {skill}
-            </span>
+        <div className="mt-12 md:mt-0 flex justify-center">
+          <div ref={imgRef} className="relative">
+            <div className="absolute -inset-3 rounded-[2.5rem] bg-gradient opacity-30 blur-xl" />
+            <img
+              className="relative h-80 w-72 md:h-[28rem] md:w-96 rounded-[2rem] object-cover object-top bg-white shadow-2xl ring-1 ring-black/5"
+              src={img}
+              alt={name}
+            />
+            <div className="absolute -bottom-5 -left-5 rounded-2xl bg-white px-5 py-3 shadow-xl ring-1 ring-gray-100">
+              <p className="text-sm font-bold text-slate-900">Full-Stack Developer</p>
+              <p className="text-xs text-gray-500">MERN · PERN · NestJS</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section className="container mx-auto max-width relative px-4 pb-16">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+          {stats.map((s) => (
+            <div key={s.label} className="rounded-3xl bg-white p-6 text-center shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1 hover:shadow-lg">
+              <p className="text-4xl font-extrabold bg-clip-text bg-gradient text-transparent">{s.value}</p>
+              <p className="mt-1 text-sm font-medium text-gray-500">{s.label}</p>
+            </div>
           ))}
         </div>
-      </div>
+      </section>
 
-      <div className="mt-10 md:mt-0 flex justify-center">
-        <div className="rounded-full bg-gradient p-1.5 shadow-xl">
-          <img
-            ref={imgRef}
-            className="h-72 w-72 md:h-96 md:w-96 rounded-full object-cover object-top bg-white"
-            src={img}
-            alt={name}
-          />
+      <section className="container mx-auto max-width relative px-4 pb-24">
+        <div className="flex items-end justify-between mb-8">
+          <div>
+            <p className="text-sm font-bold uppercase tracking-widest text-purple-600">Selected Work</p>
+            <h2 className="mt-1 text-3xl md:text-4xl font-extrabold text-dark-heading">Featured Projects</h2>
+          </div>
+          <Link to="/projects" className="hidden sm:inline font-semibold text-purple-600 hover:underline">
+            All projects →
+          </Link>
         </div>
-      </div>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          {featured.map((p) => (
+            <Link key={p.id} to={`/project/${p.id}`} className="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl">
+              <div className="overflow-hidden">
+                <img src={p.image} alt={p.title} className="h-48 w-full object-cover transition duration-500 group-hover:scale-105" />
+              </div>
+              <div className="p-6">
+                <h3 className="text-xl font-bold text-slate-900">{p.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-gray-500 line-clamp-3">{p.description}</p>
+                <p className="mt-4 text-sm font-semibold text-purple-600">View details →</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }

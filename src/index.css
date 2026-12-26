@@ -20,6 +20,9 @@
 }
 body {
   overflow-x: hidden;
+  font-family: Poppins, sans-serif;
+  background: linear-gradient(180deg, #f8fafc 0%, #ffffff 40%);
+  color: #1f2428;
 }
 /* Hide scrollbar for Chrome, Safari and Opera */
 body::-webkit-scrollbar {

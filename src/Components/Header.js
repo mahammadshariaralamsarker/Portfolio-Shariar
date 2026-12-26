@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
-import { logos, socialMediaUrl } from "../Details";
+import { socialMediaUrl } from "../Details";
 // import { FontAwesomeIconx,faFacebook } from "@fortawesome/react-fontawesome";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faFacebook, faGithub, faLinkedin, faTwitter } from '@fortawesome/free-brands-svg-icons';
@@ -13,13 +13,13 @@ function Header() {
   };
 
   const activeLinkStyle = "text-blue-500";   
-  const inactiveLinkStyle = "text-white";    
+  const inactiveLinkStyle = "text-slate-700 hover:text-purple-600 transition";    
 
   return (
-    <header className="  md:flex justify-between px-10 py-2 mt-4">
+    <header className="sticky top-0 z-50 bg-white/85 backdrop-blur-md shadow-sm md:flex justify-between items-center px-6 md:px-10 py-3">
       <div className="flex justify-between items-center     py-5 md:py-0">
         <NavLink to="/">
-          <img className="w-14" src={logos.logogradient} alt="logo" />
+          <span className="text-2xl font-extrabold bg-clip-text bg-gradient text-transparent">Shariar<span className="text-slate-900">.</span></span>
         </NavLink>
         <div onClick={toggleClass} className="cursor-pointer">
           <svg
@@ -89,17 +89,17 @@ function Header() {
         </ul>
         <ul className="flex justify-evenly items-center my-5 md:my-0 md:space-x-5 md:mr-5">
         <li>
-            <a href={github} className="text-white" target="_blank" rel="noreferrer noopener">
+            <a href={github} className="text-slate-700 hover:text-purple-600 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faGithub} />
             </a>
           </li>
           <li>
-            <a href={linkdein} className="text-white" target="_blank" rel="noreferrer noopener">
+            <a href={linkdein} className="text-slate-700 hover:text-purple-600 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </li>
           <li>
-            <a href={facebook} className="text-white" target="_blank" rel="noreferrer noopener">
+            <a href={facebook} className="text-slate-700 hover:text-purple-600 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faFacebook} />
             </a>
           </li>
