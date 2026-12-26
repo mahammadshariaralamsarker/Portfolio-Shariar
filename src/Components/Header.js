@@ -1,117 +1,53 @@
 import React, { useState } from "react";
 import { NavLink } from "react-router-dom";
 import { socialMediaUrl } from "../Details";
-// import { FontAwesomeIconx,faFacebook } from "@fortawesome/react-fontawesome";
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
-import { faFacebook, faGithub, faLinkedin, faTwitter } from '@fortawesome/free-brands-svg-icons';
+import { faFacebook, faGithub, faLinkedin } from '@fortawesome/free-brands-svg-icons';
+const links = [["/", "Home"], ["/about", "About"], ["/technologies", "Technologies"], ["/projects", "Projects"], ["/contact", "Contact"]];
 function Header() {
   const [isOpen, setIsOpen] = useState(false);
-  const { linkdein, github, twitter,facebook } = socialMediaUrl;
-
-  const toggleClass = () => {
-    setIsOpen(!isOpen);
-  };
-
-  const activeLinkStyle = "rounded-full bg-teal-50 px-4 py-2 font-semibold text-teal-700 ring-1 ring-teal-100";   
-  const inactiveLinkStyle = "rounded-full px-4 py-2 font-medium text-gray-900 transition hover:bg-gray-50 hover:text-teal-700";    
-
+  const { github, facebook, linkdein } = socialMediaUrl;
+  const close = () => setIsOpen(false);
   return (
-    <header className="sticky top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-gray-100 md:flex justify-between items-center px-6 md:px-10 py-3">
-      <div className="flex justify-between items-center     py-5 md:py-0">
-        <NavLink to="/">
-          <span className="text-2xl font-extrabold bg-clip-text bg-gradient text-transparent">Shariar<span className="text-gray-900">.</span></span>
-        </NavLink>
-        <div onClick={toggleClass} className="cursor-pointer">
-          <svg
-            className="stroke-dark-heading md:hidden"
-            width="25"
-            height="20"
-            viewBox="0 0 16 13"
-            fill="none"
-            xmlns="http://www.w3.org/2000/svg"
-          >
-            <path
-              d="M1.4375 1.3125H14.5625M1.4375 11.3125H14.5625H1.4375ZM1.4375 6.3125H14.5625H1.4375Z"
-              strokeWidth="1.875"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-            />
-          </svg>
-        </div>
+    <header className="sticky top-0 z-50 border-b border-gray-100 bg-white/85 px-5 py-3 backdrop-blur-xl md:px-10">
+      <div className="mx-auto flex max-w-6xl items-center justify-between">
+        <button onClick={() => setIsOpen(true)} aria-label="Open menu" className="flex h-11 w-11 items-center justify-center rounded-full bg-teal-50 text-teal-800 ring-1 ring-teal-100 transition active:scale-95 md:hidden">
+          <svg width="22" height="16" viewBox="0 0 16 13" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round"><path d="M1.4 1.3H14.6M1.4 6.3H10M1.4 11.3H14.6" /></svg>
+        </button>
+        <NavLink to="/" onClick={close}><span className="bg-gradient bg-clip-text text-2xl font-extrabold text-transparent">Shariar<span className="text-gray-900">.</span></span></NavLink>
+        <nav className="hidden items-center gap-1 md:flex">
+          {links.map(([to, label]) => (
+            <NavLink key={to} to={to} className={({ isActive }) => isActive ? "rounded-full bg-teal-50 px-4 py-2 font-semibold text-teal-700 ring-1 ring-teal-100" : "rounded-full px-4 py-2 font-medium text-gray-900 transition hover:bg-gray-50 hover:text-teal-700"}>{label}</NavLink>
+          ))}
+          <a href={github} target="_blank" rel="noreferrer noopener" aria-label="GitHub" className="ml-3 text-lg text-gray-900 transition hover:text-teal-700"><FontAwesomeIcon icon={faGithub} /></a>
+          <a href={facebook} target="_blank" rel="noreferrer noopener" aria-label="Facebook" className="ml-4 text-lg text-gray-900 transition hover:text-teal-700"><FontAwesomeIcon icon={faFacebook} /></a>
+        </nav>
+        <a href={github} target="_blank" rel="noreferrer noopener" aria-label="GitHub" className="flex h-11 w-11 items-center justify-center rounded-full bg-gray-50 text-lg text-gray-900 ring-1 ring-gray-100 md:hidden"><FontAwesomeIcon icon={faGithub} /></a>
       </div>
-      <nav className={` ${!isOpen ? "hidden" : null} text-center md:flex justify-between`}>
-        <ul className="font-medium md:flex items-center md:space-x-5 md:mr-10">
-          <li className="pb-1 md:pb-0">
-            <NavLink 
-              to="/" 
-              className={({ isActive }) => isActive ? activeLinkStyle : inactiveLinkStyle}
-              onClick={toggleClass}
-            >
-              Home
-            </NavLink>
-          </li>
-          <li className="pb-1 md:pb-0">
-            <NavLink 
-              to="/about" 
-              className={({ isActive }) => isActive ? activeLinkStyle : inactiveLinkStyle}
-              onClick={toggleClass}
-            >
-              About
-            </NavLink>
-          </li>
-          <li className="pb-1 md:pb-0">
-            <NavLink 
-              to="/technologies" 
-              className={({ isActive }) => isActive ? activeLinkStyle : inactiveLinkStyle}
-              onClick={toggleClass}
-            >
-              Technologies
-            </NavLink>
-          </li>
-          <li className="pb-1 md:pb-0">
-            <NavLink 
-              to="/projects" 
-              className={({ isActive }) => isActive ? activeLinkStyle : inactiveLinkStyle}
-              onClick={toggleClass}
-            >
-              Projects
-            </NavLink>
-          </li>
-          <li>
-            <NavLink 
-              to="/contact" 
-              className={({ isActive }) => isActive ? activeLinkStyle : inactiveLinkStyle}
-              onClick={toggleClass}
-            >
-              Contact
-            </NavLink>
-          </li>
-        </ul>
-        <ul className="flex justify-evenly items-center my-5 md:my-0 md:space-x-5 md:mr-5">
-        <li>
-            <a href={github} className="text-gray-900 hover:text-teal-700 transition text-lg" target="_blank" rel="noreferrer noopener">
-            <FontAwesomeIcon icon={faGithub} />
-            </a>
-          </li>
-          <li>
-            <a href={linkdein} className="text-gray-900 hover:text-teal-700 transition text-lg" target="_blank" rel="noreferrer noopener">
-            <FontAwesomeIcon icon={faLinkedin} />
-            </a>
-          </li>
-          <li>
-            <a href={facebook} className="text-gray-900 hover:text-teal-700 transition text-lg" target="_blank" rel="noreferrer noopener">
-            <FontAwesomeIcon icon={faFacebook} />
-            </a>
-          </li>
-          <li>
-            <a className="text-teal-400" href={twitter} target="_blank" rel="noreferrer noopener">
-            <FontAwesomeIcon icon={faTwitter} />
-            </a>
-          </li>
-        </ul>
-      </nav>
+      <div className={`fixed inset-0 z-[60] md:hidden ${isOpen ? "" : "pointer-events-none"}`}>
+        <div onClick={close} className={`absolute inset-0 bg-gray-900/50 backdrop-blur-sm transition-opacity duration-300 ${isOpen ? "opacity-100" : "opacity-0"}`} />
+        <aside className={`absolute left-0 top-0 flex h-full w-72 max-w-[82vw] flex-col bg-white shadow-2xl transition-transform duration-300 ease-out ${isOpen ? "translate-x-0" : "-translate-x-full"}`}>
+          <div className="flex items-center justify-between border-b border-gray-100 px-6 py-5">
+            <span className="bg-gradient bg-clip-text text-2xl font-extrabold text-transparent">Shariar<span className="text-gray-900">.</span></span>
+            <button onClick={close} aria-label="Close menu" className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-50 text-xl font-bold text-gray-900 ring-1 ring-gray-100 active:scale-95">×</button>
+          </div>
+          <nav className="flex flex-col gap-1 px-4 py-5">
+            {links.map(([to, label]) => (
+              <NavLink key={to} to={to} onClick={close} className={({ isActive }) => isActive ? "rounded-2xl bg-teal-700 px-5 py-3.5 font-semibold text-white shadow-lg shadow-teal-700/20" : "rounded-2xl px-5 py-3.5 font-medium text-gray-900 transition hover:bg-teal-50 hover:text-teal-700"}>{label}</NavLink>
+            ))}
+          </nav>
+          <div className="mt-auto border-t border-gray-100 px-6 py-5">
+            <p className="text-sm font-semibold text-gray-900">Full-Stack Developer</p>
+            <p className="mt-1 text-sm text-gray-800">React · NestJS · Shopify App</p>
+            <div className="mt-4 flex gap-3">
+              <a href={github} target="_blank" rel="noreferrer noopener" aria-label="GitHub" className="flex h-11 w-11 items-center justify-center rounded-full bg-teal-50 text-lg text-teal-800 ring-1 ring-teal-100"><FontAwesomeIcon icon={faGithub} /></a>
+              <a href={facebook} target="_blank" rel="noreferrer noopener" aria-label="Facebook" className="flex h-11 w-11 items-center justify-center rounded-full bg-teal-50 text-lg text-teal-800 ring-1 ring-teal-100"><FontAwesomeIcon icon={faFacebook} /></a>
+              <a href={linkdein} target="_blank" rel="noreferrer noopener" aria-label="LinkedIn" className="flex h-11 w-11 items-center justify-center rounded-full bg-teal-50 text-lg text-teal-800 ring-1 ring-teal-100"><FontAwesomeIcon icon={faLinkedin} /></a>
+            </div>
+          </div>
+        </aside>
+      </div>
     </header>
   );
 }
-
 export default Header;
