@@ -45,9 +45,10 @@ function Home() {
             {tagline}
           </h2>
           <p className="mt-4 text-content max-w-2xl leading-relaxed">
-            Senior Web Developer at E-Learning and Earning Ltd. I build complete
-            products — dashboards, booking systems, e-commerce, and AI-assisted
-            customer support — from database to deployment.
+            Senior Web Developer at E-Learning and Earning Ltd. I have built many
+            WordPress websites and Shopify stores, and now I am building a Shopify
+            app — plus dashboards, booking systems, and AI-assisted customer support,
+            from database to deployment.
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">

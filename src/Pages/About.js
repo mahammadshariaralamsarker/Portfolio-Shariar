@@ -20,13 +20,31 @@ function About() {
               Messenger &amp; WhatsApp inbox, and human approval for risky actions. I also build AI automation at work — n8n workflows and an API-connected Claude booking chatbot — plus RAG document bots and AI email assistants.
             </p>
           </div>
-          <div className="rounded-[2rem] bg-gray-900 p-8 text-white shadow-xl animate-floaty">
-            <p className="text-sm uppercase tracking-widest text-gray-400 font-bold">Currently</p>
-            <p className="mt-3 text-2xl font-extrabold">Senior Web Developer</p>
+          <div className="relative overflow-hidden rounded-[2rem] bg-gray-900 p-8 text-white shadow-xl">
+            <p className="inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-bold uppercase tracking-widest text-emerald-300 ring-1 ring-white/15">
+              <span className="h-2 w-2 rounded-full bg-emerald-400 animate-pulse" /> Currently
+            </p>
+            <p className="mt-4 text-2xl font-extrabold">Senior Web Developer</p>
             <p className="text-gray-300">E-Learning and Earning Ltd.</p>
-            <p className="mt-5 text-sm uppercase tracking-widest text-gray-400 font-bold">Studying</p>
-            <p className="mt-2 font-semibold">BSc CSE, Final Year</p>
-            <p className="text-gray-300">Institute of Science and Technology, Dhaka</p>
+            <div className="mt-6 space-y-4 border-t border-white/10 pt-6 text-sm">
+              <div>
+                <p className="font-bold text-white">WordPress &amp; Shopify</p>
+                <p className="mt-1 leading-relaxed text-gray-400">Built and customized many WordPress websites and Shopify stores for real clients.</p>
+              </div>
+              <div>
+                <p className="font-bold text-white">Shopify App Development</p>
+                <p className="mt-1 leading-relaxed text-gray-400">Now building a Shopify app with SupportOS — AI support, COD confirmation and fake-order detection for shops.</p>
+              </div>
+              <div>
+                <p className="font-bold text-white">AI Automation</p>
+                <p className="mt-1 leading-relaxed text-gray-400">n8n workflows and API-connected AI chatbots at work.</p>
+              </div>
+            </div>
+            <div className="mt-6 border-t border-white/10 pt-6">
+              <p className="text-sm uppercase tracking-widest text-gray-400 font-bold">Studying</p>
+              <p className="mt-2 font-semibold">BSc CSE, Final Year</p>
+              <p className="text-gray-300">Institute of Science and Technology, Dhaka</p>
+            </div>
           </div>
         </div>
       </section>

@@ -26,7 +26,7 @@ function Technologies() {
     },
     {
       title: "CMS, Commerce, AI & Automation",
-      desc: "Shops, content sites and AI-assisted products.",
+      desc: "Many WordPress sites and Shopify stores built — now building a Shopify app.",
       items: [
         [logo("wordpress"), "WordPress"], [logo("shopify"), "Shopify"], [logo("n8n"), "n8n"],
       ],
@@ -36,6 +36,9 @@ function Technologies() {
       desc: "Daily workflow — code, version control, testing, design.",
       items: [
         [git, "Git"], [github, "GitHub"], [postman, "Postman"], [figma, "Figma"],
+        [logo("vercel"), "Vercel"], [logo("render"), "Render"], [logo("supabase"), "Supabase"],
+        [logo("firebase"), "Firebase"], [logo("cloudinary"), "Cloudinary"], [logo("stripe"), "Stripe"],
+        [logo("whatsapp"), "WhatsApp API"], [logo("messenger"), "Messenger API"],
       ],
     },
   ];
