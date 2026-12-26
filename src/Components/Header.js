@@ -89,17 +89,17 @@ function Header() {
         </ul>
         <ul className="flex justify-evenly items-center my-5 md:my-0 md:space-x-5 md:mr-5">
         <li>
-            <a href={github} className="text-gray-900 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
+            <a href={github} className="text-gray-900 hover:text-teal-700 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faGithub} />
             </a>
           </li>
           <li>
-            <a href={linkdein} className="text-gray-900 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
+            <a href={linkdein} className="text-gray-900 hover:text-teal-700 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faLinkedin} />
             </a>
           </li>
           <li>
-            <a href={facebook} className="text-gray-900 hover:text-teal-600 transition text-lg" target="_blank" rel="noreferrer noopener">
+            <a href={facebook} className="text-gray-900 hover:text-teal-700 transition text-lg" target="_blank" rel="noreferrer noopener">
             <FontAwesomeIcon icon={faFacebook} />
             </a>
           </li>

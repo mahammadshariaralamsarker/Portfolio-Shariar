@@ -30,8 +30,8 @@ function Home() {
 
   return (
     <main className="relative overflow-hidden">
-      <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-teal-400/20 blur-3xl" />
-      <div className="pointer-events-none absolute top-40 -right-32 h-96 w-96 rounded-full bg-teal-500/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-32 -left-32 h-96 w-96 rounded-full bg-teal-200/40 blur-3xl" />
+      <div className="pointer-events-none absolute top-40 -right-32 h-96 w-96 rounded-full bg-teal-200/40 blur-3xl" />
 
       <section className="container mx-auto max-width section relative md:flex justify-between items-center gap-12 px-4 pt-10 md:pt-16 pb-16">
         <div ref={heroRef} className="md:w-3/5">
@@ -132,7 +132,7 @@ function Home() {
               <ul className="mt-6 grid gap-3 text-sm text-gray-200 sm:grid-cols-2">
                 {["COD order confirmation before dispatch", "Fake-order & risky-order detection", "Messenger & WhatsApp inbox in one place", "AI replies with human approval", "Separate Admin & Shop panels", "Per-shop Facebook Page connection"].map((f) => (
                   <li key={f} className="flex items-start gap-2">
-                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-teal-500/20 text-xs font-bold text-teal-300">✓</span>
+                    <span className="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-teal-200/40 text-xs font-bold text-teal-300">✓</span>
                     {f}
                   </li>
                 ))}
@@ -154,7 +154,7 @@ function Home() {
                 className="relative w-full rounded-3xl object-cover shadow-2xl ring-1 ring-white/20"
               />
               <div className="absolute -bottom-4 left-4 rounded-2xl bg-white px-4 py-2.5 text-gray-900 shadow-xl">
-                <p className="text-xs font-bold uppercase tracking-widest text-teal-600">Status</p>
+                <p className="text-xs font-bold uppercase tracking-widest text-teal-700">Status</p>
                 <p className="text-sm font-extrabold">Facebook connect &amp; AI reply built</p>
               </div>
             </div>
@@ -164,7 +164,7 @@ function Home() {
 
       <section className="container mx-auto max-width relative px-4 pb-16">
         <div className="animate-fade-up">
-          <p className="text-sm font-bold uppercase tracking-widest text-teal-600">AI Automation</p>
+          <p className="text-sm font-bold uppercase tracking-widest text-teal-700">AI Automation</p>
           <h2 className="mt-1 text-3xl md:text-4xl font-extrabold text-dark-heading">I build AI automation that does real work</h2>
           <p className="mt-3 text-content text-lg max-w-3xl">
             At my current job and in my own projects, I build n8n automations and
@@ -196,10 +196,10 @@ function Home() {
       <section className="container mx-auto max-width relative px-4 pb-24">
         <div className="flex items-end justify-between mb-8">
           <div>
-            <p className="text-sm font-bold uppercase tracking-widest text-teal-600">Selected Work</p>
+            <p className="text-sm font-bold uppercase tracking-widest text-teal-700">Selected Work</p>
             <h2 className="mt-1 text-3xl md:text-4xl font-extrabold text-dark-heading">Featured Projects</h2>
           </div>
-          <Link to="/projects" className="hidden sm:inline font-semibold text-teal-600 hover:underline">
+          <Link to="/projects" className="hidden sm:inline font-semibold text-teal-700 hover:underline">
             All projects →
           </Link>
         </div>
@@ -212,7 +212,7 @@ function Home() {
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="text-xl font-bold text-gray-900">{p.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-gray-800 line-clamp-3">{p.description}</p>
-                <p className="mt-auto pt-4 text-sm font-semibold text-teal-600">View details →</p>
+                <p className="mt-auto pt-4 text-sm font-semibold text-teal-700">View details →</p>
               </div>
             </button>
           ))}
@@ -228,7 +228,7 @@ function Home() {
             <div className="p-7 md:p-9">
               <h3 className="text-3xl font-extrabold text-gray-900">{selected.title}</h3>
               <p className="mt-3 leading-relaxed text-gray-800">{selected.description}</p>
-              <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-teal-600">{selected.techstack}</p>
+              <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-teal-700">{selected.techstack}</p>
               <div className="mt-7 flex flex-wrap gap-3">
                 <a href={selected.previewLink} target="_blank" rel="noreferrer" className="rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">Live Preview</a>
                 <a href={selected.githubLink} target="_blank" rel="noreferrer" className="rounded-full bg-gray-900 px-6 py-3 font-semibold text-white transition hover:-translate-y-0.5">View Code</a>

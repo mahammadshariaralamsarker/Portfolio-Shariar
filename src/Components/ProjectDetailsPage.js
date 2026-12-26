@@ -14,9 +14,9 @@ function ProjectDetailsPage() {
   }
   return (
     <main className="container mx-auto max-width px-4 pt-12 pb-24">
-      <Link to="/projects" className="font-semibold text-teal-600 hover:underline">← All projects</Link>
+      <Link to="/projects" className="font-semibold text-teal-700 hover:underline">← All projects</Link>
       <h1 className="mt-4 text-4xl md:text-5xl font-extrabold text-dark-heading">{project.title}</h1>
-      <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-teal-600">{project.techstack}</p>
+      <p className="mt-3 text-sm font-semibold uppercase tracking-wide text-teal-700">{project.techstack}</p>
       <img src={project.image} alt={project.title} className="mt-8 max-h-[28rem] w-full rounded-[2rem] object-cover shadow-xl ring-1 ring-gray-100" />
       <div className="mt-8 rounded-[2rem] bg-white p-7 md:p-9 shadow-sm ring-1 ring-gray-100">
         <h2 className="text-2xl font-extrabold text-gray-900">About this project</h2>

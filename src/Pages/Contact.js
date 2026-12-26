@@ -26,10 +26,10 @@ function Contact() {
 
   return (
     <main className="container mx-auto max-width px-4 pt-12 pb-24 relative overflow-hidden">
-      <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl" />
-      <div className="pointer-events-none absolute bottom-0 -right-24 h-80 w-80 rounded-full bg-teal-400/20 blur-3xl" />
+      <div className="pointer-events-none absolute -top-24 left-0 h-80 w-80 rounded-full bg-teal-200/40 blur-3xl" />
+      <div className="pointer-events-none absolute bottom-0 -right-24 h-80 w-80 rounded-full bg-teal-200/40 blur-3xl" />
       <section className="relative animate-fade-up">
-        <p className="text-sm font-bold uppercase tracking-widest text-teal-600">Contact</p>
+        <p className="text-sm font-bold uppercase tracking-widest text-teal-700">Contact</p>
         <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading leading-tight">
           Let&apos;s build something <span className="bg-clip-text bg-gradient text-transparent">great together</span>
         </h1>
@@ -44,9 +44,9 @@ function Contact() {
           {cards.map((c, i) => {
             const inner = (
               <>
-                <p className={`text-xs font-bold uppercase tracking-widest ${c.dark ? "text-teal-300" : "text-teal-600"}`}>{c.label}</p>
+                <p className={`text-xs font-bold uppercase tracking-widest ${c.dark ? "text-teal-300" : "text-teal-700"}`}>{c.label}</p>
                 <p className={`mt-2 break-all text-lg font-extrabold ${c.dark ? "text-white" : "text-gray-900"}`}>{c.value}</p>
-                <p className={`mt-1 text-sm ${c.dark ? "text-gray-400" : "text-gray-800"}`}>{c.sub}</p>
+                <p className={`mt-1 text-sm ${c.dark ? "text-gray-200" : "text-gray-800"}`}>{c.sub}</p>
               </>
             );
             const cls = `animate-fade-up rounded-[1.75rem] p-6 transition hover:-translate-y-1.5 ${c.dark ? "bg-gray-900 shadow-xl" : "bg-white shadow-sm ring-1 ring-gray-100 hover:shadow-xl"}`;
