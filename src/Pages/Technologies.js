@@ -15,7 +15,7 @@ function Technologies() {
   const Card = ({ src, name, i }) => (
     <div className="animate-fade-up rounded-3xl bg-white p-6 text-center shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-2 hover:shadow-xl" style={{ animationDelay: `${i * 0.06}s` }}>
       <img src={src} title={name} alt={name} className="mx-auto h-16 w-16 object-contain" />
-      <p className="mt-3 text-sm font-semibold text-slate-700">{name}</p>
+      <p className="mt-3 text-sm font-semibold text-gray-700">{name}</p>
     </div>
   );
 
@@ -38,7 +38,7 @@ function Technologies() {
         <h2 className="text-3xl font-extrabold text-dark-heading">Backend &amp; More</h2>
         <div className="mt-6 flex flex-wrap gap-3">
           {backend.map((t) => (
-            <span key={t} className="rounded-full bg-slate-950 px-5 py-2.5 font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-teal-700">{t}</span>
+            <span key={t} className="rounded-full bg-gray-900 px-5 py-2.5 font-semibold text-white shadow-md transition hover:-translate-y-0.5 hover:bg-teal-700">{t}</span>
           ))}
         </div>
       </section>

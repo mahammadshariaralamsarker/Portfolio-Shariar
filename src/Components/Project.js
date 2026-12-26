@@ -8,7 +8,7 @@ function Project({ id, title, image, description, techstack }) {
         <img className="h-52 w-full object-cover transition duration-500 group-hover:scale-110" src={image} alt={title} loading="lazy" />
       </div>
       <div className="p-6">
-        <h2 className="text-xl font-bold text-slate-900">{title}</h2>
+        <h2 className="text-xl font-bold text-gray-900">{title}</h2>
         <p className="mt-2 text-sm leading-relaxed text-gray-500">
           {description.length > 180 ? `${description.slice(0, 180)}...` : description}
         </p>

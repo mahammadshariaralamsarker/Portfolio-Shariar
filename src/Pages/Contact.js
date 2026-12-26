@@ -18,16 +18,16 @@ function Contact() {
         <div className="mt-10 grid sm:grid-cols-2 gap-5 text-left">
           <a href={`mailto:${email}`} className="rounded-[1.75rem] bg-white p-7 shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl">
             <p className="text-sm font-bold uppercase tracking-widest text-gray-400">Email</p>
-            <p className="mt-2 break-all font-bold text-slate-900">{email}</p>
+            <p className="mt-2 break-all font-bold text-gray-900">{email}</p>
           </a>
-          <a href={`tel:${phone}`} className="rounded-[1.75rem] bg-slate-950 p-7 text-white shadow-xl transition hover:-translate-y-1.5">
-            <p className="text-sm font-bold uppercase tracking-widest text-slate-400">Phone / WhatsApp</p>
+          <a href={`tel:${phone}`} className="rounded-[1.75rem] bg-gray-900 p-7 text-white shadow-xl transition hover:-translate-y-1.5">
+            <p className="text-sm font-bold uppercase tracking-widest text-gray-400">Phone / WhatsApp</p>
             <p className="mt-2 font-bold">{phone}</p>
           </a>
         </div>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <a href={socialMediaUrl.github} target="_blank" rel="noreferrer" className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">GitHub</a>
-          <a href={socialMediaUrl.facebook} target="_blank" rel="noreferrer" className="rounded-full border-2 border-slate-900 px-7 py-3.5 font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white">Facebook</a>
+          <a href={socialMediaUrl.facebook} target="_blank" rel="noreferrer" className="rounded-full border-2 border-gray-900 px-7 py-3.5 font-semibold text-gray-900 transition hover:bg-gray-900 hover:text-white">Facebook</a>
         </div>
         <p className="mt-8 text-sm text-gray-400">Dhaka, Bangladesh · Usually replies within a day</p>
       </section>

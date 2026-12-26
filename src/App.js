@@ -1,4 +1,5 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+import { useEffect } from "react";
 import Header from "./Components/Header";
 import Footer from "./Components/Footer";
 import Home from "./Pages/Home";
@@ -8,9 +9,10 @@ import Projects from "./Pages/Projects";
 import Technologies from "./Pages/Technologies";
 import ProjectDetailsPage from "./Components/ProjectDetailsPage";
 function App() {
+function ScrollToTop(){ const {pathname}=useLocation(); useEffect(()=>{window.scrollTo(0,0);},[pathname]); return null; }
   return (
-    <div className="container mx-auto  ">
-    <Router >
+    <div className="min-h-screen bg-white">
+    <Router><ScrollToTop />
       <Header />
       <Routes>
         <Route path="/" element={<Home />} />

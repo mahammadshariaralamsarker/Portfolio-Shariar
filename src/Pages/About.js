@@ -20,13 +20,13 @@ function About() {
               Messenger &amp; WhatsApp inbox, and human approval for risky actions.
             </p>
           </div>
-          <div className="rounded-[2rem] bg-slate-950 p-8 text-white shadow-xl animate-floaty">
-            <p className="text-sm uppercase tracking-widest text-slate-400 font-bold">Currently</p>
+          <div className="rounded-[2rem] bg-gray-900 p-8 text-white shadow-xl animate-floaty">
+            <p className="text-sm uppercase tracking-widest text-gray-400 font-bold">Currently</p>
             <p className="mt-3 text-2xl font-extrabold">Senior Web Developer</p>
-            <p className="text-slate-300">E-Learning and Earning Ltd.</p>
-            <p className="mt-5 text-sm uppercase tracking-widest text-slate-400 font-bold">Studying</p>
+            <p className="text-gray-300">E-Learning and Earning Ltd.</p>
+            <p className="mt-5 text-sm uppercase tracking-widest text-gray-400 font-bold">Studying</p>
             <p className="mt-2 font-semibold">BSc CSE, Final Year</p>
-            <p className="text-slate-300">Institute of Science and Technology, Dhaka</p>
+            <p className="text-gray-300">Institute of Science and Technology, Dhaka</p>
           </div>
         </div>
       </section>

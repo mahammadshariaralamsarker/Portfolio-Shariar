@@ -37,8 +37,8 @@ function Home() {
           <h1 className="mb-3 text-xl md:text-2xl font-semibold text-dark-heading">
             Hi, 👋 My name is
           </h1>
-          <h1 className="text-4xl bg-clip-text bg-gradient text-transparent md:text-6xl xl:text-7xl xl:leading-tight font-extrabold mb-5">
-            {name}
+          <h1 className="text-4xl bg-clip-text bg-gradient text-transparent md:text-6xl xl:text-6xl xl:leading-tight font-extrabold mb-5">
+            Shariar Alam
           </h1>
           <h2 className="text-lg text-content md:text-2xl xl:leading-relaxed font-medium max-w-2xl">
             {tagline}
@@ -53,7 +53,7 @@ function Home() {
             <Link to="/projects" className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg shadow-teal-500/25 transition hover:-translate-y-0.5 hover:shadow-xl">
               View Projects →
             </Link>
-            <Link to="/contact" className="rounded-full border-2 border-slate-900 px-7 py-3.5 font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white">
+            <Link to="/contact" className="rounded-full border-2 border-gray-900 px-7 py-3.5 font-semibold text-gray-900 transition hover:bg-gray-900 hover:text-white">
               Contact Me
             </Link>
             <a href={socialMediaUrl.github} target="_blank" rel="noreferrer" className="rounded-full border-2 border-gray-300 px-7 py-3.5 font-semibold text-dark-heading transition hover:border-gray-500">
@@ -79,7 +79,7 @@ function Home() {
               alt={name}
             />
             <div className="absolute -bottom-5 -left-5 rounded-2xl bg-white px-5 py-3 shadow-xl ring-1 ring-gray-100">
-              <p className="text-sm font-bold text-slate-900">Full-Stack Developer</p>
+              <p className="text-sm font-bold text-gray-900">Full-Stack Developer</p>
               <p className="text-xs text-gray-500">MERN · PERN · NestJS</p>
             </div>
           </div>
@@ -98,7 +98,7 @@ function Home() {
       </section>
 
       <section className="container mx-auto max-width relative px-4 pb-16">
-        <div className="relative overflow-hidden rounded-[2rem] bg-slate-950 px-6 py-10 md:px-12 md:py-14 text-white shadow-2xl">
+        <div className="relative overflow-hidden rounded-[2rem] bg-gray-900 px-6 py-10 md:px-12 md:py-14 text-white shadow-2xl">
           <div className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-teal-600/30 blur-3xl" />
           <div className="pointer-events-none absolute -bottom-24 left-0 h-72 w-72 rounded-full bg-cyan-500/25 blur-3xl" />
           <div className="relative md:flex items-center justify-between gap-10">
@@ -110,7 +110,7 @@ function Home() {
               <h2 className="mt-5 text-3xl md:text-5xl font-extrabold leading-tight">
                 SupportOS — AI support for online shops
               </h2>
-              <p className="mt-4 text-slate-300 leading-relaxed md:text-lg">
+              <p className="mt-4 text-gray-300 leading-relaxed md:text-lg">
                 I am actively building SupportOS: COD order confirmation, fake-order
                 detection, Messenger &amp; WhatsApp inbox, and AI replies with human
                 approval for risky actions. Separate Admin and Shop panels, built with
@@ -119,14 +119,14 @@ function Home() {
               </p>
               <div className="mt-6 flex flex-wrap gap-2">
                 {["NestJS", "Next.js", "PostgreSQL", "Prisma", "Docker", "Gemini AI", "Messenger API", "WhatsApp API"].map((t) => (
-                  <span key={t} className="rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-medium text-slate-200 ring-1 ring-white/10">{t}</span>
+                  <span key={t} className="rounded-full bg-white/10 px-3.5 py-1.5 text-sm font-medium text-gray-200 ring-1 ring-white/10">{t}</span>
                 ))}
               </div>
             </div>
             <div className="mt-8 md:mt-0 shrink-0 rounded-3xl bg-white/5 p-6 ring-1 ring-white/10 backdrop-blur">
-              <p className="text-sm font-semibold uppercase tracking-widest text-slate-400">Status</p>
+              <p className="text-sm font-semibold uppercase tracking-widest text-gray-400">Status</p>
               <p className="mt-2 text-2xl font-extrabold">In Development</p>
-              <p className="mt-1 text-sm text-slate-400">Facebook connect &amp; AI reply flow built.<br />Pilot shops coming next.</p>
+              <p className="mt-1 text-sm text-gray-400">Facebook connect &amp; AI reply flow built.<br />Pilot shops coming next.</p>
               <Link to="/projects" className="mt-5 inline-block rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">
                 See the project →
               </Link>
@@ -152,7 +152,7 @@ function Home() {
                 <img src={p.image} alt={p.title} className="h-48 w-full object-cover transition duration-500 group-hover:scale-105" />
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-bold text-slate-900">{p.title}</h3>
+                <h3 className="text-xl font-bold text-gray-900">{p.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-gray-500 line-clamp-3">{p.description}</p>
                 <p className="mt-4 text-sm font-semibold text-teal-600">View details →</p>
               </div>
