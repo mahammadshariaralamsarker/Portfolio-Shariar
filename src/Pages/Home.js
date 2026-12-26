@@ -1,4 +1,4 @@
-import React, { useRef, useEffect } from "react";
+import React, { useRef, useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import gsap from "gsap";
 import { personalDetails, socialMediaUrl, projectDetails, contactDetails } from "../Details";
@@ -21,6 +21,7 @@ function Home() {
     { value: "10+", label: "Projects Built" },
     { value: "3", label: "Roles: Frontend · Backend · Instructor" },
   ];
+  const [selected, setSelected] = useState(null);
   const featured = ["SupportOS", "ShebaCare", "Medi Mart"].map((t) => projectDetails.find((p) => p.title === t)).filter(Boolean);
 
   return (
@@ -184,19 +185,39 @@ function Home() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {featured.map((p) => (
-            <Link key={p.id} to={`/project/${p.id}`} className="group overflow-hidden rounded-3xl bg-white shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl">
+            <button key={p.id} onClick={() => setSelected(p)} className="group flex h-full flex-col overflow-hidden rounded-3xl bg-white text-left shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl">
               <div className="overflow-hidden">
                 <img src={p.image} alt={p.title} className="h-48 w-full object-cover transition duration-500 group-hover:scale-105" />
               </div>
-              <div className="p-6">
+              <div className="flex flex-1 flex-col p-6">
                 <h3 className="text-xl font-bold text-gray-900">{p.title}</h3>
                 <p className="mt-2 text-sm leading-relaxed text-gray-500 line-clamp-3">{p.description}</p>
-                <p className="mt-4 text-sm font-semibold text-teal-600">View details →</p>
+                <p className="mt-auto pt-4 text-sm font-semibold text-teal-600">View details →</p>
               </div>
-            </Link>
+            </button>
           ))}
         </div>
       </section>
+      {selected && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center bg-gray-900/70 p-4 backdrop-blur-sm" onClick={() => setSelected(null)}>
+          <div className="animate-fade-up max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-[2rem] bg-white shadow-2xl" onClick={(e) => e.stopPropagation()}>
+            <div className="relative">
+              <img src={selected.image} alt={selected.title} className="h-64 w-full object-cover" />
+              <button onClick={() => setSelected(null)} aria-label="Close" className="absolute right-4 top-4 flex h-10 w-10 items-center justify-center rounded-full bg-gray-900/80 text-xl font-bold text-white transition hover:bg-gray-900">×</button>
+            </div>
+            <div className="p-7 md:p-9">
+              <h3 className="text-3xl font-extrabold text-gray-900">{selected.title}</h3>
+              <p className="mt-3 leading-relaxed text-gray-600">{selected.description}</p>
+              <p className="mt-4 text-sm font-semibold uppercase tracking-wide text-teal-600">{selected.techstack}</p>
+              <div className="mt-7 flex flex-wrap gap-3">
+                <a href={selected.previewLink} target="_blank" rel="noreferrer" className="rounded-full bg-gradient px-6 py-3 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">Live Preview</a>
+                <a href={selected.githubLink} target="_blank" rel="noreferrer" className="rounded-full bg-gray-900 px-6 py-3 font-semibold text-white transition hover:-translate-y-0.5">View Code</a>
+                <button onClick={() => setSelected(null)} className="rounded-full border-2 border-gray-200 px-6 py-3 font-semibold text-gray-700 transition hover:border-gray-400">Close</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </main>
   );
 }
