@@ -21,7 +21,7 @@ import projectImage1 from "./assets/projects/medi-mart.png";
 import projectImage2 from "./assets/projects/Bike Management.png";
 import projectImage3 from "./assets/projects/ETicket.png";
 import projectImage4 from "./assets/projects/globalAcademia.png";
-import projectImage5 from "./assets/projects/storySafari.png";
+import projectImage5 from "./assets/projects/supportos.jpg";
 import projectImage6 from "./assets/projects/project6.jpg";
 
 // Logos
@@ -165,7 +165,7 @@ Plan your journey with ease.`,
   {
     id: 4,
     title: "ShebaCare",
-    image: projectImage4,
+    image: projectImage6,
     description: `Doctor appointment platform with Patient, Doctor, and Admin roles. Includes Google and email OTP login, JWT role-based authorization, doctor search, Stripe booking, double-booking prevention, offers, payment ledger, dashboards, and dynamic content management.`,
     techstack: "Next.js, TypeScript, NestJS, PostgreSQL, Prisma, JWT, Stripe, Tailwind CSS",
        previewLink: "https://shebacare-frontend.vercel.app",
@@ -183,8 +183,8 @@ Plan your journey with ease.`,
   {
     id: 6,
     title: "Global Academia",
-    image: projectImage6,
-    description: `Education platform frontend with course browsing and a clean responsive interface, built as a complete web project with structured pages and reusable components.`,
+    image: projectImage4,
+    description: `Education consultancy platform for studying abroad — 100% scholarship guidance for China, diploma to PhD, with services, scholarship and admission pages and a clean responsive interface, built as a complete web project with structured pages and reusable components.`,
     techstack: "HTML, CSS, JavaScript, React, Tailwind CSS",
     previewLink: "https://6525608411ddcb38f9e30cd4--flourishing-caramel-4d2d77.netlify.app/",
     githubLink: "https://github.com/mahammadshariaralamsarker/global_academia",
