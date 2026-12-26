@@ -61,7 +61,7 @@ function Technologies() {
         <section key={cat.title} className="relative mt-14 animate-fade-up" style={{ animationDelay: `${ci * 0.1}s` }}>
           <div className="flex flex-wrap items-end justify-between gap-2">
             <h2 className="text-3xl font-extrabold text-dark-heading">{cat.title}</h2>
-            <p className="text-sm text-gray-500">{cat.desc}</p>
+            <p className="text-sm text-gray-600">{cat.desc}</p>
           </div>
           <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5">
             {cat.items.map(([src, name], i) => (

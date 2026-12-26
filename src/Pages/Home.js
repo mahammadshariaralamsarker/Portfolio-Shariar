@@ -88,7 +88,7 @@ function Home() {
             />
             <div className="absolute -bottom-5 -left-5 rounded-2xl bg-white px-5 py-3 shadow-xl ring-1 ring-gray-100">
               <p className="text-sm font-bold text-gray-900">Full-Stack Developer</p>
-              <p className="text-xs text-gray-500">MERN · PERN · NestJS</p>
+              <p className="text-xs text-gray-600">MERN · PERN · NestJS</p>
             </div>
           </div>
         </div>
@@ -99,7 +99,7 @@ function Home() {
           {stats.map((s) => (
             <div key={s.label} className="rounded-3xl bg-white p-6 text-center shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1 hover:shadow-lg">
               <p className="text-4xl font-extrabold bg-clip-text bg-gradient text-transparent">{s.value}</p>
-              <p className="mt-1 text-sm font-medium text-gray-500">{s.label}</p>
+              <p className="mt-1 text-sm font-medium text-gray-600">{s.label}</p>
             </div>
           ))}
         </div>
@@ -177,7 +177,7 @@ function Home() {
           ].map(([title, desc], i) => (
             <div key={title} className="animate-fade-up rounded-3xl bg-white p-6 shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl hover:ring-teal-200" style={{ animationDelay: `${i * 0.08}s` }}>
               <p className="text-lg font-bold text-gray-900">{title}</p>
-              <p className="mt-2 text-sm leading-relaxed text-gray-500">{desc}</p>
+              <p className="mt-2 text-sm leading-relaxed text-gray-600">{desc}</p>
             </div>
           ))}
         </div>
@@ -206,7 +206,7 @@ function Home() {
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="text-xl font-bold text-gray-900">{p.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-500 line-clamp-3">{p.description}</p>
+                <p className="mt-2 text-sm leading-relaxed text-gray-600 line-clamp-3">{p.description}</p>
                 <p className="mt-auto pt-4 text-sm font-semibold text-teal-600">View details →</p>
               </div>
             </button>

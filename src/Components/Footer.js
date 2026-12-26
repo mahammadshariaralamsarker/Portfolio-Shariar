@@ -33,7 +33,7 @@ function Footer() {
           </div>
         </div>
       </div>
-      <div className="border-t border-white/10 py-5 text-center text-xs text-gray-500">
+      <div className="border-t border-white/10 py-5 text-center text-xs text-gray-400">
         © {new Date().getFullYear()} Mahammad Shariar Alam Sarker · Built with React &amp; Tailwind CSS
       </div>
     </footer>
