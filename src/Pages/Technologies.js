@@ -4,15 +4,15 @@ import { techStackDetails } from "../Details";
 const logo = (slug) => `https://cdn.simpleicons.org/${slug}`;
 
 function Technologies() {
-  const { html, css, js, react, redux, tailwind, bootstrap, nextjs, vscode, git, github, npm, postman, figma } = techStackDetails;
+  const { react, redux, tailwind, nextjs, git, github, postman, figma } = techStackDetails;
 
   const categories = [
     {
       title: "Frontend",
       desc: "Interfaces users love — fast, responsive, animated.",
       items: [
-        [html, "HTML5"], [css, "CSS3"], [js, "JavaScript"], [logo("typescript"), "TypeScript"],
-        [react, "React"], [nextjs, "Next.js"], [redux, "Redux"], [tailwind, "Tailwind CSS"], [bootstrap, "Bootstrap"],
+        [logo("typescript"), "TypeScript"], [react, "React"], [nextjs, "Next.js"],
+        [redux, "Redux"], [tailwind, "Tailwind CSS"],
       ],
     },
     {
@@ -37,8 +37,7 @@ function Technologies() {
       title: "Tools",
       desc: "Daily workflow — code, version control, testing, design.",
       items: [
-        [vscode, "VS Code"], [git, "Git"], [github, "GitHub"],
-        [figma, "Figma"], [npm, "npm"], [postman, "Postman"],
+        [git, "Git"], [github, "GitHub"], [postman, "Postman"], [figma, "Figma"],
       ],
     },
   ];
