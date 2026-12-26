@@ -133,7 +133,7 @@ export const projectDetails = [
     id: 1,
     title: "Medi Mart",
     image: projectImage1,
-    description: `Developed a full-stack role-based e-commerce and bike servicing platform using MERN stack with Next.js and ShurjoPay integration. The system includes separate dashboards for sellers and buyers, secure authentication with JWT, and fine-grained access control for managing products, services, and orders. Implemented ShurjoPay for payment processing, enabling users to complete transactions and receive automated invoices. Users can request bike servicing, receive discounts from sellers, and get feedback from admins after service completion. The application supports full profile management, real-time user-seller interaction, and complete CRUD operations for products and services.`,
+    description: `Full-stack medicine e-commerce with seller and buyer dashboards, JWT authentication, role-based access, ShurjoPay payment, automated PDF invoices, and complete product and order management.`,
     techstack: " React, Next.js, TypeScript, Tailwind CSS, Redux Toolkit, Radix UI, React Hook Form, Zod,Node.js, Express.js, MongoDB, Mongoose, JWT, Bcrypt, Cloudinary, Multer,ShurjoPay API, PDF Invoice (React PDF), Role-based Access Control, Vite, ESLint, Prettier, ts-node-dev, Git, Postman, VS Code",
     previewLink: "https://medi-mart-client-nine.vercel.app/",
     githubLink: "https://github.com/mahammadshariaralamsarker/medi-mart-client",

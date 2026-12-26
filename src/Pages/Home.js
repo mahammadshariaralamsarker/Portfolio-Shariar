@@ -211,7 +211,7 @@ function Home() {
               </div>
               <div className="flex flex-1 flex-col p-6">
                 <h3 className="text-xl font-bold text-gray-900">{p.title}</h3>
-                <p className="mt-2 text-sm leading-relaxed text-gray-800 line-clamp-3">{p.description}</p>
+                <p className="mt-2 overflow-hidden text-sm leading-6 text-gray-800" style={{ display: "-webkit-box", WebkitLineClamp: 4, WebkitBoxOrient: "vertical" }}>{p.description}</p>
                 <p className="mt-auto pt-4 text-sm font-semibold text-teal-700">View details →</p>
               </div>
             </button>
