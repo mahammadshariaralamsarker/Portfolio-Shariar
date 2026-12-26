@@ -16,7 +16,7 @@
   @apply  pt-6 ;
 }
 .text-content {
-  @apply dark:text-light-content text-dark-content;
+  @apply text-dark-content;
 }
 body {
   overflow-x: hidden;
