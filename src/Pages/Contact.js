@@ -1,22 +1,37 @@
 import React from "react";
-import { contactDetails } from "../Details";
+import { contactDetails, socialMediaUrl } from "../Details";
 
 function Contact() {
   const { email, phone } = contactDetails;
   return (
-    <main className="container mx-auto max-width section">
-      <h1 className="text-center text-2xl md:text-3xl lg:text-6xl text-dark-heading dark:text-light-heading font-semibold md:font-bold">
-        For any questions please drop a mail
-      </h1>
-      <h3 className="text-center text-3xl md:text-4xl lg:text-6xl text-gradient font-semibold md:font-bold pt-5 md:pt-10 md:pb-6">
-        <a href={`mailto:${email}`}>{email}</a>
-      </h3>
-      <span className="text-center text-content text-xl font-light block">or</span>
-      <h3 className="text-center text-3xl md:text-4xl lg:text-6xl text-gradient font-semibold md:font-bold pt-2 md:py-6">
-        <a href={`tel:${phone}`}>{phone}</a>
-      </h3>
+    <main className="container mx-auto max-width px-4 pt-12 pb-24 relative overflow-hidden">
+      <div className="pointer-events-none absolute -top-24 left-1/3 h-80 w-80 rounded-full bg-purple-400/20 blur-3xl" />
+      <section className="relative mx-auto max-w-3xl text-center animate-fade-up">
+        <p className="text-sm font-bold uppercase tracking-widest text-purple-600">Contact</p>
+        <h1 className="mt-2 text-4xl md:text-6xl font-extrabold text-dark-heading leading-tight">
+          Let&apos;s build something <span className="bg-clip-text bg-gradient text-transparent">great</span>
+        </h1>
+        <p className="mt-4 text-content text-lg">
+          Have a project, a job opportunity, or a shop that needs smarter support?
+          My inbox is open.
+        </p>
+        <div className="mt-10 grid sm:grid-cols-2 gap-5 text-left">
+          <a href={`mailto:${email}`} className="rounded-[1.75rem] bg-white p-7 shadow-sm ring-1 ring-gray-100 transition hover:-translate-y-1.5 hover:shadow-xl">
+            <p className="text-sm font-bold uppercase tracking-widest text-gray-400">Email</p>
+            <p className="mt-2 break-all font-bold text-slate-900">{email}</p>
+          </a>
+          <a href={`tel:${phone}`} className="rounded-[1.75rem] bg-slate-950 p-7 text-white shadow-xl transition hover:-translate-y-1.5">
+            <p className="text-sm font-bold uppercase tracking-widest text-slate-400">Phone / WhatsApp</p>
+            <p className="mt-2 font-bold">{phone}</p>
+          </a>
+        </div>
+        <div className="mt-8 flex flex-wrap justify-center gap-3">
+          <a href={socialMediaUrl.github} target="_blank" rel="noreferrer" className="rounded-full bg-gradient px-7 py-3.5 font-semibold text-white shadow-lg transition hover:-translate-y-0.5">GitHub</a>
+          <a href={socialMediaUrl.facebook} target="_blank" rel="noreferrer" className="rounded-full border-2 border-slate-900 px-7 py-3.5 font-semibold text-slate-900 transition hover:bg-slate-900 hover:text-white">Facebook</a>
+        </div>
+        <p className="mt-8 text-sm text-gray-400">Dhaka, Bangladesh · Usually replies within a day</p>
+      </section>
     </main>
   );
 }
-
 export default Contact;

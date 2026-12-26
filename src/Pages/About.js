@@ -4,47 +4,51 @@ import { personalDetails, workDetails, eduDetails } from "../Details";
 
 function About() {
   return (
-    <main className="container mx-auto   pt-10 pb-20 ">
-      <section  className="container mx-auto   p-6 md:p-10">
-        <h1 className="text-2xl text-dark-heading dark:text-light-heading md:text-4xl xl:text-5xl xl:leading-tight font-bold">
-          About Me
+    <main className="container mx-auto max-width px-4 pt-12 pb-24 relative overflow-hidden">
+      <div className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-purple-400/20 blur-3xl" />
+      <section className="relative animate-fade-up">
+        <p className="text-sm font-bold uppercase tracking-widest text-purple-600">About</p>
+        <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading">
+          Developer, instructor, <span className="bg-clip-text bg-gradient text-transparent">builder.</span>
         </h1>
-        <p className="text-content py-8 lg:max-w-3xl">{personalDetails.about}</p>
+        <div className="mt-8 grid md:grid-cols-3 gap-6">
+          <div className="md:col-span-2 rounded-[2rem] bg-white p-8 shadow-sm ring-1 ring-gray-100">
+            <p className="text-content leading-relaxed text-lg">{personalDetails.about}</p>
+            <p className="mt-4 text-content leading-relaxed">
+              Right now I am actively building <strong>SupportOS</strong> — AI customer
+              support for online shops with COD confirmation, fake-order detection,
+              Messenger &amp; WhatsApp inbox, and human approval for risky actions.
+            </p>
+          </div>
+          <div className="rounded-[2rem] bg-slate-950 p-8 text-white shadow-xl animate-floaty">
+            <p className="text-sm uppercase tracking-widest text-slate-400 font-bold">Currently</p>
+            <p className="mt-3 text-2xl font-extrabold">Senior Web Developer</p>
+            <p className="text-slate-300">E-Learning and Earning Ltd.</p>
+            <p className="mt-5 text-sm uppercase tracking-widest text-slate-400 font-bold">Studying</p>
+            <p className="mt-2 font-semibold">BSc CSE, Final Year</p>
+            <p className="text-slate-300">Institute of Science and Technology, Dhaka</p>
+          </div>
+        </div>
       </section>
-      <section className="container mx-auto     p-6 md:p-10">
-        <h1 className="text-2xl text-dark-heading dark:text-light-heading md:text-4xl xl:text-5xl xl:leading-tight font-bold">
-          Work Experience
-        </h1>
-        {React.Children.toArray(
-          workDetails.map(({ Position, Company, Location, Type, Duration }) => (
-            <Work
-              position={Position}
-              company={Company}
-              location={Location}
-              type={Type}
-              duration={Duration}
-            />
-          ))
-        )}
+
+      <section className="relative mt-16 animate-fade-up delay-1">
+        <h2 className="text-3xl md:text-4xl font-extrabold text-dark-heading">Work Experience</h2>
+        <div className="mt-6 rounded-[2rem] bg-white p-6 md:p-8 shadow-sm ring-1 ring-gray-100">
+          {React.Children.toArray(workDetails.map(({ Position, Company, Location, Type, Duration }) => (
+            <Work position={Position} company={Company} location={Location} type={Type} duration={Duration} />
+          )))}
+        </div>
       </section>
-      <section className="container mx-auto     p-6 md:p-10">
-        <h1 className="text-2xl pt-10 text-dark-heading dark:text-light-heading md:text-4xl xl:text-5xl xl:leading-tight font-bold">
-          Education
-        </h1>
-        {React.Children.toArray(
-          eduDetails.map(({ Position, Company, Location, Type, Duration }) => (
-            <Work
-              position={Position}
-              company={Company}
-              location={Location}
-              type={Type}
-              duration={Duration}
-            />
-          ))
-        )}
+
+      <section className="relative mt-16 animate-fade-up delay-2">
+        <h2 className="text-3xl md:text-4xl font-extrabold text-dark-heading">Education</h2>
+        <div className="mt-6 rounded-[2rem] bg-white p-6 md:p-8 shadow-sm ring-1 ring-gray-100">
+          {React.Children.toArray(eduDetails.map(({ Position, Company, Location, Type, Duration }) => (
+            <Work position={Position} company={Company} location={Location} type={Type} duration={Duration} />
+          )))}
+        </div>
       </section>
     </main>
   );
 }
-
 export default About;
