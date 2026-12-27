@@ -8,7 +8,7 @@ function About() {
       <div className="pointer-events-none absolute -top-24 right-0 h-80 w-80 rounded-full bg-teal-200/40 blur-3xl" />
       <section className="relative animate-fade-up">
         <p className="text-sm font-bold uppercase tracking-widest text-teal-700">About</p>
-        <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading">
+        <h1 className="mt-2 text-3xl md:text-4xl font-extrabold text-dark-heading">
           Developer, instructor, <span className="bg-clip-text bg-gradient text-transparent">builder.</span>
         </h1>
         <div className="mt-8 grid items-start md:grid-cols-3 gap-6">
@@ -50,7 +50,7 @@ function About() {
       </section>
 
       <section className="relative mt-16 animate-fade-up delay-1">
-        <h2 className="text-3xl md:text-4xl font-extrabold text-dark-heading">Work Experience</h2>
+        <h2 className="text-2xl md:text-3xl font-extrabold text-dark-heading">Work Experience</h2>
         <div className="mt-6 rounded-[2rem] bg-white p-6 md:p-8 shadow-sm ring-1 ring-gray-100">
           {React.Children.toArray(workDetails.map(({ Position, Company, Location, Type, Duration }) => (
             <Work position={Position} company={Company} location={Location} type={Type} duration={Duration} />
@@ -59,7 +59,7 @@ function About() {
       </section>
 
       <section className="relative mt-16 animate-fade-up delay-2">
-        <h2 className="text-3xl md:text-4xl font-extrabold text-dark-heading">Education</h2>
+        <h2 className="text-2xl md:text-3xl font-extrabold text-dark-heading">Education</h2>
         <div className="mt-6 rounded-[2rem] bg-white p-6 md:p-8 shadow-sm ring-1 ring-gray-100">
           {React.Children.toArray(eduDetails.map(({ Position, Company, Location, Type, Duration }) => (
             <Work position={Position} company={Company} location={Location} type={Type} duration={Duration} />

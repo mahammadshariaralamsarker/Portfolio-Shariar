@@ -43,7 +43,7 @@ function Home() {
           <h1 className="mb-3 text-xl md:text-2xl font-semibold text-dark-heading">
             Hi, 👋 My name is
           </h1>
-          <h1 className="text-4xl bg-clip-text bg-gradient text-transparent md:text-6xl xl:text-6xl xl:leading-tight font-extrabold mb-5">
+          <h1 className="text-3xl bg-clip-text bg-gradient text-transparent md:text-5xl xl:text-5xl xl:leading-tight font-extrabold mb-5">
             Shariar Alam
           </h1>
           <h2 className="text-lg text-content md:text-2xl xl:leading-relaxed font-medium max-w-2xl">
@@ -123,7 +123,7 @@ function Home() {
                 <span className="h-2 w-2 rounded-full bg-teal-400 animate-pulse" />
                 Currently Building · In Development
               </p>
-              <h2 className="mt-5 text-3xl md:text-5xl font-extrabold leading-tight">
+              <h2 className="mt-5 text-2xl md:text-4xl font-extrabold leading-tight">
                 SupportOS — AI support for online shops
               </h2>
               <p className="mt-4 text-gray-300 leading-relaxed md:text-lg">
@@ -168,7 +168,7 @@ function Home() {
       <section className="container mx-auto max-width relative px-4 pb-16">
         <div className="animate-fade-up">
           <p className="text-sm font-bold uppercase tracking-widest text-teal-700">AI Automation</p>
-          <h2 className="mt-1 text-3xl md:text-4xl font-extrabold text-dark-heading">I build AI automation that does real work</h2>
+          <h2 className="mt-1 text-2xl md:text-3xl font-extrabold text-dark-heading">I build AI automation that does real work</h2>
           <p className="mt-3 text-content text-lg max-w-3xl">
             At my current job and in my own projects, I build n8n automations and
             AI chatbots connected to real APIs — booking assistants, Messenger and
@@ -200,7 +200,7 @@ function Home() {
         <div className="flex items-end justify-between mb-8">
           <div>
             <p className="text-sm font-bold uppercase tracking-widest text-teal-700">Selected Work</p>
-            <h2 className="mt-1 text-3xl md:text-4xl font-extrabold text-dark-heading">Featured Projects</h2>
+            <h2 className="mt-1 text-2xl md:text-3xl font-extrabold text-dark-heading">Featured Projects</h2>
           </div>
           <Link to="/projects" className="hidden sm:inline font-semibold text-teal-700 hover:underline">
             All projects →

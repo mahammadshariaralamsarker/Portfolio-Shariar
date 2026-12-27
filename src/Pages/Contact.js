@@ -30,7 +30,7 @@ function Contact() {
       <div className="pointer-events-none absolute bottom-0 -right-24 h-80 w-80 rounded-full bg-teal-200/40 blur-3xl" />
       <section className="relative animate-fade-up">
         <p className="text-sm font-bold uppercase tracking-widest text-teal-700">Contact</p>
-        <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading leading-tight">
+        <h1 className="mt-2 text-3xl md:text-4xl font-extrabold text-dark-heading leading-tight">
           Let&apos;s build something <span className="bg-clip-text bg-gradient text-transparent">great together</span>
         </h1>
         <p className="mt-3 text-content text-lg max-w-2xl">

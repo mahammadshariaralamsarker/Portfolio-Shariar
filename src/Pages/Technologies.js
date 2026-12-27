@@ -49,7 +49,7 @@ function Technologies() {
       <div className="pointer-events-none absolute top-96 -right-24 h-80 w-80 rounded-full bg-teal-200/40 blur-3xl" />
       <section className="relative animate-fade-up">
         <p className="text-sm font-bold uppercase tracking-widest text-teal-700">Technologies</p>
-        <h1 className="mt-2 text-4xl md:text-5xl font-extrabold text-dark-heading">
+        <h1 className="mt-2 text-3xl md:text-4xl font-extrabold text-dark-heading">
           My <span className="bg-clip-text bg-gradient text-transparent">Tech Stack</span>
         </h1>
         <p className="mt-3 text-content text-lg max-w-2xl">
@@ -60,7 +60,7 @@ function Technologies() {
       {categories.map((cat, ci) => (
         <section key={cat.title} className="relative mt-14 animate-fade-up" style={{ animationDelay: `${ci * 0.1}s` }}>
           <div className="flex flex-wrap items-end justify-between gap-2">
-            <h2 className="text-3xl font-extrabold text-dark-heading">{cat.title}</h2>
+            <h2 className="text-2xl font-extrabold text-dark-heading">{cat.title}</h2>
             <p className="text-sm text-gray-800">{cat.desc}</p>
           </div>
           <div className="mt-6 grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-5">
