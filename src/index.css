@@ -43,7 +43,7 @@ body::-webkit-scrollbar {
 .delay-1 { animation-delay: .05s; } .delay-2 { animation-delay: .1s; } .delay-3 { animation-delay: .15s; }
 .bg-gradient { background-size: 200% 200%; animation: gradientMove 6s ease infinite; }
 
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; font-size: 93.75%; }
 ::selection { background: #0d9488; color: #fff; }
 h1, h2, h3 { font-family: Poppins, Inter, sans-serif; letter-spacing: -0.02em; }
 a, button { -webkit-tap-highlight-color: transparent; }
